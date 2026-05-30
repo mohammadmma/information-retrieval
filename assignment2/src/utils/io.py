@@ -121,8 +121,13 @@ def load_stopwords(path: Path) -> frozenset[str]:
 class Corpus:
     """
     Holds both the content and the ID↔filename mapping together.
+
+    Fields:
+        documents: dict[int, str | list[str]]   # docID → raw content
+        docid_to_filename: dict[int, str] # docID → original filename
+        filename_to_docid: dict[str, int] # reverse lookup
     """
-    documents: dict[int, str]         # docID → raw content
+    documents: dict[int, str | list[str]]         # docID → raw content
     docid_to_filename: dict[int, str] # docID → original filename
     filename_to_docid: dict[str, int] # reverse lookup
 

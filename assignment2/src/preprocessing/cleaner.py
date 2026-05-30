@@ -1,34 +1,53 @@
-"""
-preprocessing/cleaner.py
-
-Responsibility: transform raw text into a clean, normalized string.
-Output of cleaner → input of tokenizer (still a string, not tokens yet).
-
-Design:
-- Each cleaning step is a private method → Single Responsibility
-- Steps are orchestrated by one public method: clean()
-- Which steps run is controlled by PreprocessingConfig → Open/Closed Principle
-  (add a new step by adding a config flag, not by modifying clean())
-- No state is stored between calls → all methods are pure functions
-"""
-
 import re
 import unicodedata
 import logging
 from config import default_config, CleanerConfig
+from src.utils.io import Corpus
 from abc import ABC, abstractmethod
 
 logger = logging.getLogger(__name__)
 
-class Cleaner(ABC):
+
+# ── Abstract base ────────────────────────────────────────────────────────────
+class CleanerBase(ABC):
     """An interface for all the Cleaner classes which is going to use in pipeline."""
 
     @abstractmethod
     def clean(self, text: str) -> str:
-        pass
+        """
+        Clean text and returned the cleaned text.
+
+        Args:
+            text: string from a document
+
+        Returns:
+            cleaned strings
+        """
+        ...
+
+    def clean_corpus(self, corpus: Corpus) -> Corpus:
+        """
+        Apply clean() across an entire corpus.
+        
+        This is the Template Method pattern:
+        base class defines the algorithm structure (loop over corpus),
+        subclass defines the step (how to clean one doc).
+
+        GOOD:
+            cleaner.clean_corpus(corpus)  # strategy injected, pipeline unaware
+        """
+        for doc_id, text in corpus.documents.items():
+            corpus.documents[doc_id] = self.clean(text)
+
+        logger.info(
+            f"cleaned {len(corpus.documents)} documents"
+        )
+        return corpus
 
 
-class TextCleaner(Cleaner):
+
+# ── Concrete strategies ──────────────────────────────────────────────────────
+class NaiveTextCleaner(CleanerBase):
     """
     Cleans a raw document string step by step.
     """
@@ -146,3 +165,33 @@ class TextCleaner(Cleaner):
         multiple spaces, tabs, newlines into a single space.
         """
         return self._SPACE_PATTERN.sub(" ", text).strip()
+    
+
+# ── Factory ───────────────────────────────────────────────────────────────────
+
+# Registry maps config string → class
+_CLEANER_REGISTRY: dict[str, type[CleanerBase]] = {
+    "naive":       NaiveTextCleaner,
+}
+
+
+def get_cleaner(strategy: str = "naive", cfg: CleanerConfig = default_config.preprocessing.cleaner_cfg) -> CleanerBase:
+    """
+    Factory function — returns the right cleaner for the given strategy name.
+
+    Usage:
+        cleaner = get_cleaner("naive")
+        cleaned_text = cleaner.clean(raw_text)
+        OR
+        cleaner.clean_corpus(corpus)
+    """
+    if strategy not in _CLEANER_REGISTRY:
+        available = list(_CLEANER_REGISTRY.keys())
+        raise ValueError(
+            f"Unknown cleaner strategy: '{strategy}'. "
+            f"Available: {available}"
+        )
+
+    cleaner_class = _CLEANER_REGISTRY[strategy]
+    logger.info(f"Cleaner selected: {cleaner_class.__name__}")
+    return cleaner_class(cfg)
