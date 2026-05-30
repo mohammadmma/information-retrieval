@@ -71,17 +71,33 @@ class PathConfig:
 # ─────────────────────────────────────────────
 
 @dataclass(frozen=True)
-class PreprocessingConfig:
-    """
-    Controls what preprocessing steps are active.
-    """
+class CleanerConfig:
     lowercase: bool = True
     remove_punctuation: bool = True
     remove_numbers: bool = True
-    remove_stopwords: bool = True
+
+@dataclass(frozen=True)
+class TokenizerConfig:
+    min_token_length: int = 2
+
+@dataclass(frozen=True)
+class NormalizerConfig:
     apply_stemming: bool = True
-    apply_lemmatization: bool = False   # off by default; lemmatization is heavy
-    min_token_length: int = 2      # drop single-character tokens
+    apply_lemmatization: bool = False
+
+@dataclass(frozen=True)
+class StopWordConfig:
+    remove_stopwords: bool = True
+
+@dataclass(frozen=True)
+class PreprocessingConfig:
+    cleaner_cfg: CleanerConfig = field(default_factory=CleanerConfig)
+    tokenizer_cfg: TokenizerConfig = field(default_factory=TokenizerConfig)
+    normalizer_cfg: NormalizerConfig = field(default_factory=NormalizerConfig)
+    stopword_cfg: StopWordConfig = field(default_factory=StopWordConfig)
+
+
+
 
 
 # ─────────────────────────────────────────────
@@ -120,6 +136,6 @@ class ProjectConfig:
 #  Module-level singleton
 #  Import this object everywhere, not the class.
 # ─────────────────────────────────────────────
-config = ProjectConfig()
+default_config = ProjectConfig()
 
 
