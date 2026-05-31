@@ -10,7 +10,7 @@ logger = logging.getLogger(__name__)
 
 # ── Abstract base ────────────────────────────────────────────────────────────
 class CleanerBase(ABC):
-    """An interface for all the Cleaner classes which is going to use in pipeline."""
+    """An interface for all the Cleaner classes which is going to be used in pipeline."""
 
     @abstractmethod
     def clean(self, text: str) -> str:
@@ -25,22 +25,30 @@ class CleanerBase(ABC):
         """
         ...
 
-    def clean_corpus(self, corpus: Corpus) -> Corpus:
+    def clean_corpus(self, corpus: dict[int, str]) -> dict[int, str]:
         """
-        Apply clean() across an entire corpus.
-        
-        This is the Template Method pattern:
-        base class defines the algorithm structure (loop over corpus),
-        subclass defines the step (how to clean one doc).
+        Convenience method — applies clean() across a corpus directly.
+
+        Use for:
+        - Unit testing this step in isolation
+        - Quick experiments in a notebook
+        - Using the tokenizer standalone without a full pipeline
+
+        In production, prefer PreprocessingPipeline.run() which handles
+        all steps, short-circuiting, logging, and PipelineResult.
+
+        BAD — using this in main.py as primary processing:
+            cleaned_text = cleaner.clean_corpus(corpus)   ← bypasses pipeline
+            tokens = tokenizer.tokenize_corpus(corpus)   ← bypasses pipeline
+            tokens = remover.remove_corpus(tokens)       ← manual chaining
+            tokens = normalizer.normalize_corpus(tokens) ← error-prone
 
         GOOD:
-            cleaner.clean_corpus(corpus)  # strategy injected, pipeline unaware
+            result = pipeline.run(corpus)                ← single call
         """
-        for doc_id, text in corpus.documents.items():
-            corpus.documents[doc_id] = self.clean(text)
-
+        corpus = {doc_id: self.clean(doc_text) for doc_id, doc_text in corpus.items()}
         logger.info(
-            f"cleaned {len(corpus.documents)} documents"
+            f"cleaned {len(corpus)} documents"
         )
         return corpus
 

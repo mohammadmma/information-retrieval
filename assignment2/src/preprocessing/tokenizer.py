@@ -55,27 +55,35 @@ class TokenizerBase(ABC):
         """
         ...
 
-    def tokenize_corpus(self, corpus: Corpus) -> Corpus:
+    def tokenize_corpus(self, corpus: dict[int, str]) -> dict[int, list[str]]:
         """
-        Apply tokenize() across an entire corpus.
-        
-        This is the Template Method pattern:
-        base class defines the algorithm structure (loop over corpus),
-        subclass defines the step (how to tokenize one doc).
+        Convenience method — applies tokenize() across a corpus directly.
+
+        Use for:
+        - Unit testing this step in isolation
+        - Quick experiments in a notebook
+        - Using the tokenizer standalone without a full pipeline
+
+        In production, prefer PreprocessingPipeline.run() which handles
+        all steps, short-circuiting, logging, and PipelineResult.
+
+        BAD — using this in main.py as primary processing:
+            tokens = tokenizer.tokenize_corpus(corpus)   ← bypasses pipeline
+            tokens = remover.remove_corpus(tokens)       ← manual chaining
+            tokens = normalizer.normalize_corpus(tokens) ← error-prone
 
         GOOD:
-            tokenizer.tokenize_corpus(corpus)  # strategy injected, pipeline unaware
+            result = pipeline.run(corpus)                ← single call
         """
-        for doc_id, text in corpus.documents.items():
-            corpus.documents[doc_id] = self.tokenize(text)
+        corpus = {doc_id: self.tokenize(doc_text) for doc_id, doc_text in corpus.items()}
 
-        total_tokens = sum(len(t) for t in corpus.documents.values())
+        total_tokens = sum(len(t) for t in corpus.values())
         logger.info(
-            f"Tokenized {len(corpus.documents)} documents | "
+            f"Tokenized {len(corpus)} documents | "
             f"total tokens: {total_tokens} | "
-            f"avg per doc: {total_tokens // max(len(corpus.documents), 1)}"
+            f"avg per doc: {total_tokens // max(len(corpus), 1)}"
         )
-        return corpus.documents
+        return corpus
 
 
 # ── Concrete strategies ──────────────────────────────────────────────────────

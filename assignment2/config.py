@@ -23,7 +23,7 @@ class PathConfig:
     """
 
     # This makes paths work regardless of where you run the script from.
-    root: Path = field(default_factory=lambda: Path(__file__))
+    root: Path = field(default_factory=lambda: Path(__file__).parent)
 
     @property
     def data_raw(self) -> Path:
@@ -82,8 +82,8 @@ class TokenizerConfig:
 
 @dataclass(frozen=True)
 class NormalizerConfig:
-    apply_stemming: bool = True
-    apply_lemmatization: bool = False
+    apply_stemming: bool = False
+    apply_lemmatization: bool = True
 
 @dataclass(frozen=True)
 class StopWordConfig:
