@@ -153,7 +153,7 @@ def get_stopword_remover(
             f"Available: {available}"
         )
     remover_class = _STOPWORD_REMOVER_REGISTRY[strategy]
-    logger.info(f"Cleaner selected: {remover_class.__name__}")
+    logger.info(f"Stopword remover selected: {remover_class.__name__}")
 
     stopwords = load_stopwords(stopword_path)
 
