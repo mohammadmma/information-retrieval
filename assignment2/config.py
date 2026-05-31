@@ -51,7 +51,7 @@ class PathConfig:
 
     @property
     def stopwords_file(self) -> Path:
-        return self.root / "src" / "preprocessing" / "stopwords.txt"
+        return self.root / "data" / "stopwords.txt"
 
     @property
     def vocab_output(self) -> Path:
