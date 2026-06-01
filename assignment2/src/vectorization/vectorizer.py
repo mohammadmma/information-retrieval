@@ -27,7 +27,7 @@ class DocumentKeywords:
 
     @property
     def count(self) -> int:
-        return len(self.terms)
+        return len(self.terms_scores)
 
     def as_dict(self) -> dict:
         """
@@ -147,7 +147,7 @@ class KeywordExtractor:
 
         return DocumentKeywords(
             doc_id = doc_id,
-            term_score = top_pairs,
+            terms_scores = top_pairs,
             total_unique_terms = total_unique,
         )
 
