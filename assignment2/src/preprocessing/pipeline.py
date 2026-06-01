@@ -1,12 +1,3 @@
-"""
-preprocessing/pipeline.py  (revised)
-
-Chain of Responsibility Pattern:
-- Each step is an independent handler
-- Pipeline is a list of steps — order defined at build time
-- Adding/removing/reordering steps = zero changes to existing classes
-"""
-
 import logging
 from abc import ABC, abstractmethod
 from dataclasses import dataclass, field
@@ -28,11 +19,6 @@ class Document:
     """
     Travels through the pipeline carrying its state at each stage.
     Each step reads its input from here and writes its output back here.
-
-    Why not pass raw str/list between steps directly?
-    - Steps would need to know what the previous step returned
-    - You couldn't inspect intermediate state for debugging
-    - Adding a step that needs both clean text AND tokens would be impossible
 
     With Document, every step has access to all previous state.
     """
@@ -164,14 +150,6 @@ class PreprocessingPipeline:
     The order is defined by whoever builds the pipeline — not here.
     This class has NO knowledge of what steps exist or what order makes sense.
     That's entirely the Builder's responsibility.
-
-    GOOD — pipeline just runs whatever steps it's given:
-        pipeline = PreprocessingPipeline(steps=[s1, s2, s3])
-
-    BAD — pipeline knows about specific steps:
-        def run(self):
-            self._cleaner.clean()       ← knows CleaningStep exists
-            self._tokenizer.tokenize()  ← order hardcoded here
     """
 
     def __init__(self, steps: list[PipelineStep]):
@@ -233,20 +211,6 @@ class PipelineBuilder:
 
     The default order is the standard IR preprocessing order.
     But you can override it completely with .with_steps() for experiments.
-
-    GOOD — want to skip stopword removal for an experiment?
-        pipeline = (
-            PipelineBuilder()
-            .with_steps([
-                CleaningStep(TextCleaner()),
-                TokenizingStep(get_tokenizer("nltk")),
-                NormalizingStep(get_normalizer("stemming")),
-                # StopwordStep omitted entirely
-            ])
-            .build()
-        )
-
-    No existing class was modified. OCP respected.
     """
 
     def __init__(self):
@@ -307,7 +271,3 @@ class PipelineBuilder:
             steps.append(NormalizingStep(normalizer))
 
         return PreprocessingPipeline(steps=steps)
-    
-#     steps.append(CleaningStep(get_cleaner(self._cleaner_strategy if self._cleaner_strategy else pass)))
-
-# how can i do it pythonic? xD

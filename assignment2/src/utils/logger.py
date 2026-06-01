@@ -1,11 +1,3 @@
-"""
-utils/logger.py
-
-Central logging configuration.
-Call setup_logging() once at the start of main.py or your notebook.
-Everything else just does logging.getLogger(__name__) as before.
-"""
-
 import logging
 import sys
 from pathlib import Path

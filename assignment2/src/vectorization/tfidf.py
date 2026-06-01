@@ -1,20 +1,3 @@
-"""
-vectorization/tfidf.py
-
-Responsibility: compute TF-IDF scores for every term in every document.
-
-Input:  processed corpus  dict[int, list[str]]   (from pipeline)
-        vocabulary        Vocabulary              (from VocabularyBuilder)
-Output: TFIDFMatrix — { docID → { term → score } }
-
-Design:
-- TFIDFScorer        : computes scores for one document (SRP)
-- TFIDFMatrix        : holds and serves the full result (data container)
-- TFIDFVectorizer    : orchestrates scoring across corpus (SRP)
-- Strategy Pattern   : TF formula is injectable (sublinear vs raw)
-- No I/O here        : persistence is caller's responsibility
-"""
-
 import math
 import logging
 from abc import ABC, abstractmethod
@@ -32,17 +15,6 @@ logger = logging.getLogger(__name__)
 class TFStrategy(ABC):
     """
     Abstract TF computation strategy.
-
-    Why Strategy Pattern here?
-    TF has multiple valid formulations used in different IR systems.
-    Swapping TF formula = swap strategy, zero changes elsewhere.
-
-    Raw TF:       tf(t,d) = count(t,d) / len(d)
-    Sublinear TF: tf(t,d) = 1 + log(count(t,d))   if count > 0 else 0
-
-    Sublinear dampens the effect of very high term counts.
-    "machine" appearing 100 times vs 10 times doesn't mean
-    it's 10× more important — log scale captures this intuition.
     """
 
     @abstractmethod
@@ -76,12 +48,6 @@ class SublinearTFStrategy(TFStrategy):
     Note: NOT divided by doc length.
     Sublinear TF has its own implicit normalization via the log.
     Dividing again would double-normalize — a common mistake.
-
-    BAD:
-        return (1 + math.log(term_count)) / doc_length   ← double normalization
-
-    GOOD:
-        return 1 + math.log(term_count)
     """
     def compute(self, term_count: int, doc_length: int) -> float:
         if term_count == 0:
@@ -112,22 +78,6 @@ class TFIDFMatrix:
     Holds TF-IDF scores for the entire corpus.
 
     scores: { docID → { term → tfidf_score } }
-
-    Why a dataclass wrapper and not a raw dict?
-    - Typed — downstream code knows what it receives
-    - Encapsulates query methods (get_score, get_top_terms)
-      so callers don't implement sorting logic themselves
-    - Easy to extend (add metadata fields) without breaking callers
-
-    Sparse by design:
-        Only terms that APPEAR in a document are stored.
-        Terms with score=0 are never stored.
-        { doc_0: {"machine": 0.084, "learn": 0.031} }
-        NOT:
-        { doc_0: {"machine": 0.084, "learn": 0.031, "aardvark": 0.0, ...} }
-
-        For 13,000 docs × 10,000 terms, storing zeros would be
-        ~130M entries. Sparse storage keeps it to ~500K real entries.
     """
     scores: dict[int, dict[str, float]] = field(default_factory=dict)
     total_documents: int = 0
@@ -138,12 +88,6 @@ class TFIDFMatrix:
     def get_score(self, doc_id: int, term: str) -> float:
         """
         Returns 0.0 for missing doc/term combinations — never raises.
-
-        BAD:
-            matrix.scores[doc_id][term]    ← KeyError if doc or term missing
-
-        GOOD:
-            matrix.get_score(doc_id, term) ← safe, returns 0.0
         """
         return self.scores.get(doc_id, {}).get(term, 0.0)
 
@@ -153,12 +97,10 @@ class TFIDFMatrix:
 
         Args:
             doc_id: document ID
-            n:      number of top terms to return
+            n: number of top terms to return
 
         Returns:
             [(term, score), ...] sorted highest score first
-
-        Used by vectorizer.py to extract top 10% keywords.
         """
         doc_scores = self.scores.get(doc_id, {})
 
@@ -175,7 +117,6 @@ class TFIDFMatrix:
     def get_top_percent(self, doc_id: int, percent: float = 0.10) -> list[tuple[str, float]]:
         """
         Return top N% of terms by score for a document.
-        This directly implements your assignment requirement.
 
         Args:
             doc_id:  document ID
@@ -189,7 +130,6 @@ class TFIDFMatrix:
         if not doc_scores:
             return []
 
-        # how many terms is 10% of this document's unique terms?
         # math.ceil ensures at least 1 term even for very short documents
         n = max(1, math.ceil(len(doc_scores) * percent))
         return self.get_top_terms(doc_id, n)
@@ -212,14 +152,6 @@ class TFIDFScorer:
     """
     Computes TF-IDF scores for a single document.
     Stateless — no document-specific state stored between calls.
-
-    Why separate from TFIDFVectorizer?
-        Vectorizer owns the corpus loop and orchestration.
-        Scorer owns the math for one document.
-        SRP: one reason to change each.
-
-        If you want to change the TF formula → change Scorer (or swap strategy).
-        If you want to change how corpus is iterated → change Vectorizer.
     """
 
     def __init__(
@@ -245,7 +177,7 @@ class TFIDFScorer:
             1. Count term occurrences in this document
             2. For each unique term:
                a. Compute TF via strategy
-               b. Fetch IDF from vocabulary
+               b. Fetch IDF from self_idf which is passed through by fit()
                c. Multiply → TF-IDF
             3. Skip terms not in vocabulary (OOV from test docs)
 
@@ -254,11 +186,6 @@ class TFIDFScorer:
 
         Returns:
             { term → tfidf_score }  sparse — only non-zero scores stored
-
-        Why Counter and not a manual loop?
-            Counter is implemented in C — faster than a pure Python
-            defaultdict loop for counting. Small gain per doc,
-            meaningful across 13,000 docs.
         """
         if not tokens:
             return {}
@@ -275,17 +202,13 @@ class TFIDFScorer:
                 continue
 
             tf  = self._tf_strategy.compute(count, doc_length)
-            idf = self._idf.get(term, self._oov_idf)
+            idf = self._idf.get(term)
 
             tfidf = tf * idf
 
             # only store non-zero scores — maintains sparsity
             if tfidf > 0:
                 scores[term] = round(tfidf, 6)
-                # round to 6 decimal places:
-                # - reduces JSON file size significantly
-                # - 6 places is far more precision than IR needs
-                # - avoids floating point noise (0.08400000000000001)
 
         return scores
 
@@ -302,12 +225,12 @@ class TFIDFVectorizer:
 
     Why fit/transform separation?
 
-        WRONG:
+        # WRONG:
             train_matrix = vectorizer.score(train_corpus)
             test_matrix  = vectorizer.score(test_corpus)
             # test IDF computed from test docs — data leakage!
 
-        CORRECT:
+        # CORRECT:
             vectorizer.fit(train_corpus)          # IDF from train only
             train_matrix = vectorizer.transform(train_corpus)
             test_matrix  = vectorizer.transform(test_corpus)
@@ -343,16 +266,13 @@ class TFIDFVectorizer:
 
     def fit(self, corpus: dict[int, list[str]]) -> Self:
         """
-        'Fit' here means: verify this corpus matches the vocabulary.
-        IDF is already computed inside Vocabulary (from VocabularyBuilder).
+        Compute IDF for every vocabulary term from the TRAINING corpus.
+        This is where IDF is born — not in Vocabulary.
 
-        We don't recompute IDF here — Vocabulary already owns it.
-        fit() exists to:
-        1. Mirror the scikit-learn API convention
-        2. Validate corpus/vocabulary alignment
-        3. Set _is_fitted flag for transform() guard
+        After fit():
+            self._idf = { "machine": 4.36, "learn": 3.12, ... }
 
-        Returns self for fluent chaining:
+        Returns self for **fluent chaining**:
             matrix = vectorizer.fit(train).transform(train)
         """
         if not corpus:
@@ -367,9 +287,8 @@ class TFIDFVectorizer:
 
         # OOV fallback IDF — used for test terms not in vocabulary
         # conservative estimate: as if term appeared in 1 doc
-        self._oov_idf = math.log((1 + total_docs) / 2) + 1
+        self._oov_idf = math.log((1 + total_docs) / 1 + 1) + 1
 
-        # now scorer can be built — it needs IDF
         self._scorer = TFIDFScorer(self._vocab, self._idf, self._oov_idf, self._tf_strategy)
         self._is_fitted = True
 

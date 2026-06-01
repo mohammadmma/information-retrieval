@@ -1,22 +1,9 @@
-"""
-utils/io.py — File I/O utilities for the IR project.
-
-Design decisions:
-- All functions are pure (no side effects beyond reading/writing files)
-- Uses pathlib.Path throughout — not raw strings
-- Raises descriptive exceptions instead of silently returning None
-- Logging instead of print() — production-grade habit
-- Each function does ONE thing (Single Responsibility Principle)
-"""
-
 import json
 import logging
 from pathlib import Path
 from dataclasses import dataclass
 
 logger = logging.getLogger(__name__)
-# __name__ means the log messages will be tagged "utils.io" automatically
-# so you always know which module produced a log line.
 
 
 # ─────────────────────────────────────────────
@@ -89,24 +76,6 @@ def read_lines(path: Path, skip_empty: bool = True) -> list[str]:
 def load_stopwords(path: Path) -> frozenset[str]:
     """
     Load a stopword list (one word per line) and return a frozenset.
-
-    Why frozenset and not list?
-    - Membership check  →  "word" in stopwords
-    - list:      O(n)   — scans every element
-    - frozenset: O(1)   — hash lookup
-    For a vocabulary of 10,000 tokens and 500 stopwords, this is a 500x speedup
-    on the inner loop of your preprocessor.
-
-    Why frozenset over set?
-    - frozenset is immutable — nobody can accidentally .add() to it later.
-
-    BAD:
-        stopwords = read_lines(path)           # list — slow lookups
-        if token in stopwords: ...             # O(n) every time
-
-    GOOD:
-        stopwords = load_stopwords(path)       # frozenset — O(1) every time
-        if token in stopwords: ...
     """
     lines = read_lines(path, skip_empty=True)
     stopwords = frozenset(word.lower() for word in lines)
@@ -127,9 +96,9 @@ class Corpus:
         docid_to_filename: dict[int, str] # docID → original filename
         filename_to_docid: dict[str, int] # reverse lookup
     """
-    documents: dict[int, str | list[str]]         # docID → raw content
-    docid_to_filename: dict[int, str] # docID → original filename
-    filename_to_docid: dict[str, int] # reverse lookup
+    documents: dict[int, str | list[str]]
+    docid_to_filename: dict[int, str]
+    filename_to_docid: dict[str, int]
 
     def __len__(self):
         return len(self.documents)
@@ -143,7 +112,7 @@ def load_corpus(directory: Path) -> Corpus:
     Returns:
         Corpus object containing documents and both lookup maps.
     """
-    files = sorted(directory.glob("*.txt"))  # sorted → stable IDs across runs
+    files = sorted(directory.glob("*.txt"))
 
     if not files:
         raise FileNotFoundError(f"No .txt files found in {directory}")
@@ -152,7 +121,7 @@ def load_corpus(directory: Path) -> Corpus:
     docid_to_filename = {}
     filename_to_docid = {}
 
-    for doc_id, file in enumerate(files, start=1):  # enumerate gives you 1,2,3...
+    for doc_id, file in enumerate(files, start=1):
         content = read_text_file(file)
         documents[doc_id] = content
         docid_to_filename[doc_id] = file.name
@@ -190,7 +159,6 @@ def save_json(data: dict | list, path: Path, indent: int = 2) -> None:
 
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=indent, ensure_ascii=False)
-        # ensure_ascii=False → preserves non-ASCII chars (important for multilingual text)
 
     logger.info(f"Saved JSON to: {path}")
 

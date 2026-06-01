@@ -37,13 +37,13 @@ class CleanerBase(ABC):
         In production, prefer PreprocessingPipeline.run() which handles
         all steps, short-circuiting, logging, and PipelineResult.
 
-        BAD — using this in main.py as primary processing:
+        # BAD — using this in main.py as primary processing:
             cleaned_text = cleaner.clean_corpus(corpus)   ← bypasses pipeline
             tokens = tokenizer.tokenize_corpus(corpus)   ← bypasses pipeline
             tokens = remover.remove_corpus(tokens)       ← manual chaining
             tokens = normalizer.normalize_corpus(tokens) ← error-prone
 
-        GOOD:
+        # GOOD:
             result = pipeline.run(corpus)                ← single call
         """
         corpus = {doc_id: self.clean(doc_text) for doc_id, doc_text in corpus.items()}
@@ -63,7 +63,7 @@ class NaiveTextCleaner(CleanerBase):
     _URL_PATTERN     = re.compile(r'https?://\S+|www\.\S+')
     _EMAIL_PATTERN   = re.compile(r'\S+@\S+\.\S+')
     _HTML_PATTERN    = re.compile(r'<[^>]+>')
-    _PUNCT_PATTERN   = re.compile(r'[^\w\s]')  # anything not word-char or whitespace
+    _PUNCT_PATTERN   = re.compile(r'[^\w\s]')
     _NUMBER_PATTERN  = re.compile(r'\b\d+\b')
     _SPACE_PATTERN   = re.compile(r'\s+')
 

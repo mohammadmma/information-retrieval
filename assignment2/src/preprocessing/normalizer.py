@@ -1,18 +1,3 @@
-"""
-preprocessing/normalizer.py
-
-Responsibility: reduce tokens to their base/root form.
-Input:  list[str]  (from StopwordRemover)
-Output: list[str]  (normalized tokens, passed to pipeline output)
-
-Design:
-- NormalizerBase: abstract contract          (LSP, ISP)
-- StemmingNormalizer: Porter stemmer         (concrete strategy)
-- LemmatizationNormalizer: WordNet lemmatizer (concrete strategy)
-- get_normalizer(): factory with registry    (OCP, DIP)
-- Strategy Pattern: pipeline never references concrete classes
-"""
-
 import logging
 from abc import ABC, abstractmethod
 
@@ -51,11 +36,11 @@ class NormalizerBase(ABC):
     """
     Contract every normalizer must fulfill.
 
-    Only ONE abstract method: normalize_token().
-    normalize() and normalize_corpus() are inherited for free —
-    subclasses only define HOW to normalize one token.
+    - Only ONE abstract method: normalize_token().
+    - normalize() and normalize_corpus() are inherited for free —
+    - subclasses only define HOW to normalize one token.
 
-    This is the Template Method pattern again:
+    This is the Template Method pattern:
     - Base class owns the algorithm structure (loop, logging, filtering)
     - Subclass owns the single step (stem or lemmatize)
     """
@@ -94,13 +79,13 @@ class NormalizerBase(ABC):
         In production, prefer PreprocessingPipeline.run() which handles
         all steps, short-circuiting, logging, and PipelineResult.
 
-        BAD — using this in main.py as primary processing:
+        # BAD — using this in main.py as primary processing:
             cleaned_text = cleaner.clean_corpus(corpus)   ← bypasses pipeline
             tokens = tokenizer.tokenize_corpus(corpus)   ← bypasses pipeline
             tokens = remover.remove_corpus(tokens)       ← manual chaining
             tokens = normalizer.normalize_corpus(tokens) ← error-prone
 
-        GOOD:
+        # GOOD:
             result = pipeline.run(corpus)                ← single call
         """
         result = {doc_id: self.normalize(tokens) for doc_id, tokens in corpus.items()}
@@ -126,12 +111,6 @@ class StemmingNormalizer(NormalizerBase):
     - Speed is critical (large corpus, tight deadline)
     - You're doing baseline experiments and want fast iteration
     - Your downstream model is bag-of-words (doesn't care about real words)
-
-    BAD practice:
-        self._stemmer = PorterStemmer()   # inside normalize_token()
-        # re-instantiates the stemmer on EVERY token call
-    GOOD:
-        instantiate once in __init__, reuse forever
     """
 
     _SUPPORTED = {"porter": PorterStemmer, "snowball": lambda: SnowballStemmer('english')}
@@ -176,14 +155,8 @@ class LemmatizationNormalizer(NormalizerBase):
     With POS:
         lemmatize("better", pos="a")  → "good"   ✓
         lemmatize("ran",    pos="v")  → "run"     ✓
-
-    So we POS-tag the whole token list first, then lemmatize with correct tags.
-    This is slower but linguistically correct — the right trade-off for IR.
     """
 
-    # WordNet uses different POS codes than NLTK tagger.
-    # This map translates between them.
-    # N=noun, V=verb, R=adverb, J=adjective (NLTK) → wordnet constants
     _POS_MAP = {
         "N": wordnet.NOUN,
         "V": wordnet.VERB,
@@ -208,19 +181,6 @@ class LemmatizationNormalizer(NormalizerBase):
     def normalize(self, tokens: list[str]) -> list[str]:
         """
         Override normalize() to POS-tag the full list before lemmatizing.
-
-        Why override here and not in normalize_token()?
-        POS tagging works on a LIST — it needs surrounding words for context.
-        "He runs fast" → "runs" tagged as VBZ (verb)
-        "The runs scored" → "runs" tagged as NNS (noun)
-        Single-token context gets this wrong. Full-list context gets it right.
-
-        BAD:
-            [self._lemmatizer.lemmatize(t) for t in tokens]
-            # no POS → defaults to NOUN for everything → wrong for verbs/adjectives
-
-        GOOD (what we do):
-            pos_tag full list → lemmatize each token with its correct POS
         """
         if not tokens:
             return []
@@ -277,12 +237,12 @@ def get_normalizer(
         3. None — if both config flags are off, normalization is skipped
 
     Usage:
-        # Let config decide (normal usage)
-        normalizer = get_normalizer()
+        - Let config decide (normal usage)
+            normalizer = get_normalizer()
 
-        # Force a specific strategy (experiments)
-        normalizer = get_normalizer("stemming")
-        normalizer = get_normalizer("lemmatization")
+        - Force a specific strategy (experiments)
+            normalizer = get_normalizer("stemming")
+            normalizer = get_normalizer("lemmatization")
     """
 
     # explicit argument takes priority

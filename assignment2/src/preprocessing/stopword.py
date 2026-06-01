@@ -1,17 +1,3 @@
-"""
-preprocessing/stopwords.py
-
-Responsibility: remove stopword tokens from a token list.
-Input:  list[str]  (from Tokenizer)
-Output: list[str]  (filtered, passed to Normalizer)
-
-Design:
-- StopwordRemover is a simple, focused class — pure SRP
-- Stopword list is injected, not hardcoded — Dependency Inversion Principle
-- Filter logic is a pure function — no state mutation
-- Extends easily: custom stopwords addable without touching core logic
-"""
-
 import logging
 from pathlib import Path
 
@@ -52,13 +38,13 @@ class StopWordRemoverBase(ABC):
         In production, prefer PreprocessingPipeline.run() which handles
         all steps, short-circuiting, logging, and PipelineResult.
 
-        BAD — using this in main.py as primary processing:
+        # BAD — using this in main.py as primary processing:
             cleaned_text = cleaner.clean_corpus(corpus)   ← bypasses pipeline
             tokens = tokenizer.tokenize_corpus(corpus)   ← bypasses pipeline
             tokens = remover.remove_corpus(tokens)       ← manual chaining
             tokens = normalizer.normalize_corpus(tokens) ← error-prone
 
-        GOOD:
+        # GOOD:
             result = pipeline.run(corpus)                ← single call
         """
         total_before = sum(len(t) for t in corpus.values())
@@ -77,19 +63,6 @@ class StopWordRemoverBase(ABC):
 class ManualStopwordRemover(StopWordRemoverBase):
     """
     Filters stopword tokens from a token list.
-
-    Dependency Inversion in action:
-        StopwordRemover doesn't know WHERE stopwords come from.
-        It receives a frozenset — could be from a file, a database,
-        hardcoded in a test. The class doesn't care.
-
-    GOOD:
-        remover = StopwordRemover(stopwords)   # inject the dependency
-    BAD:
-        class StopwordRemover:
-            def __init__(self):
-                self._stopwords = load_stopwords("stopwords.txt")  # hardcoded source
-                # untestable, unswappable, violates DIP
     """
 
     def __init__(

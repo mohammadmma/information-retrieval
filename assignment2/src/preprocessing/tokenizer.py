@@ -12,9 +12,6 @@ logger = logging.getLogger(__name__)
 
 # ── NLTK resource bootstrap ──────────────────────────────────────────────────
 # Called once at module import time.
-# quiet=True suppresses NLTK's noisy download banner.
-# BAD: putting this inside __init__ or tokenize() — runs on every instantiation
-# GOOD: module level — runs once when the module is first imported
 
 def _ensure_nltk_resources() -> None:
     """
@@ -67,12 +64,12 @@ class TokenizerBase(ABC):
         In production, prefer PreprocessingPipeline.run() which handles
         all steps, short-circuiting, logging, and PipelineResult.
 
-        BAD — using this in main.py as primary processing:
+        # BAD — using this in main.py as primary processing:
             tokens = tokenizer.tokenize_corpus(corpus)   ← bypasses pipeline
             tokens = remover.remove_corpus(tokens)       ← manual chaining
             tokens = normalizer.normalize_corpus(tokens) ← error-prone
 
-        GOOD:
+        # GOOD:
             result = pipeline.run(corpus)                ← single call
         """
         corpus = {doc_id: self.tokenize(doc_text) for doc_id, doc_text in corpus.items()}
@@ -91,16 +88,6 @@ class TokenizerBase(ABC):
 class NLTKTokenizer(TokenizerBase):
     """
     Uses NLTK's word_tokenize — the standard for academic IR.
-
-    word_tokenize uses the Punkt sentence tokenizer under the hood,
-    then splits tokens within sentences. Handles:
-    - Contractions:  "isn't" → ["is", "n't"]
-    - Punctuation:   separated as own tokens (your cleaner removed them already)
-    - Abbreviations: "U.S." kept as one token
-
-    min_length: drops tokens shorter than N characters AFTER tokenization.
-    Your config has min_token_length=2 — drops single chars like "a", "s"
-    that slip through contraction splitting.
     """
 
     def __init__(self, cfg: TokenizerConfig = default_config.preprocessing.tokenizer_cfg):
@@ -121,7 +108,7 @@ class WhitespaceTokenizer(TokenizerBase):
     Useful as a baseline to compare against NLTKTokenizer.
     Also useful for already-tokenized datasets (one token per space).
 
-    BAD to use in production — only here for comparison/testing.
+    # BAD to use in production — only here for comparison/testing.
     """
 
     def __init__(self, cfg: TokenizerConfig = default_config.preprocessing.tokenizer_cfg):
