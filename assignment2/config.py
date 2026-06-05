@@ -40,6 +40,10 @@ class PathConfig:
     @property
     def test_dir(self) -> Path:
         return self.data_raw / "test"
+    
+    @property
+    def gt_test_dir(self) -> Path:
+        return self.data_raw / "test_gt"
 
     @property
     def train_files(self) -> list[Path]:

@@ -156,9 +156,8 @@ def step_evaluate(retrieval_results, train_corpus, test_corpus, k_values):
     logger.info("=" * 60)
     logger.info("STEP 6 — Evaluation")
     logger.info("=" * 60)
-    project_root = Path(__file__).resolve().parent.parent
     gt_loader = GroundTruthLoader(
-        gt_directory    = project_root / "Yelp_Dataset" / "test_gt",
+        gt_directory    = default_config.paths.gt_test_dir,
         corpus_map      = train_corpus.filename_to_docid,
         test_corpus_map = test_corpus.filename_to_docid,
     )
