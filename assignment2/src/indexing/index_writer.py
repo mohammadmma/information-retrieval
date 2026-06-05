@@ -70,7 +70,7 @@ class IndexWriter:
                 f.write(f"{term}: {term_dict.df}\n")
 
                 # one posting per line: "DocID42:3"
-                for doc_id in term_dict.posting_list.doc_ids:   # doc_ids already sorted
+                for doc_id in term_dict.posting_list.get_doc_ids():   # doc_ids already sorted
                     tf = term_dict.posting_list.get_tf(doc_id)
                     f.write(f"DocID={doc_id}: TF={tf}\n")
 
