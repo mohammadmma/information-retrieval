@@ -202,7 +202,7 @@ def step_save(train_keywords, test_keywords, report):
 def main():
     # ── logging ───────────────────────────────────────────────────────
     setup_logging(
-        level    = "INFO",
+        level    = "DEBUG",
         log_file = default_config.paths.root / "logs" / "run.log",
     )
 

@@ -1,0 +1,8346 @@
+{
+  "macro_averages": {
+    "1": {
+      "precision": 0.21717171717171718,
+      "recall": 0.021717171717171715,
+      "f1": 0.03948576675849403,
+      "n_queries": 198
+    },
+    "5": {
+      "precision": 0.09494949494949495,
+      "recall": 0.047474747474747475,
+      "f1": 0.0632996632996633,
+      "n_queries": 198
+    },
+    "10": {
+      "precision": 0.0707070707070707,
+      "recall": 0.0707070707070707,
+      "f1": 0.07070707070707072,
+      "n_queries": 198
+    },
+    "20": {
+      "precision": 0.05025252525252526,
+      "recall": 0.10050505050505051,
+      "f1": 0.06700336700336701,
+      "n_queries": 198
+    }
+  },
+  "per_query": {
+    "1": {
+      "1": {
+        "query_id": 1,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 1,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 1,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 1,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "2": {
+      "1": {
+        "query_id": 2,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 2,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 2,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 2,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "3": {
+      "1": {
+        "query_id": 3,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 3,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 3,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 3,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "4": {
+      "1": {
+        "query_id": 4,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 4,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 4,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 4,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "5": {
+      "1": {
+        "query_id": 5,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 5,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 5,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 5,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "6": {
+      "1": {
+        "query_id": 6,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 6,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 6,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 6,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "7": {
+      "1": {
+        "query_id": 7,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 7,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 7,
+        "k": 10,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "hits": 2,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 7,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "8": {
+      "1": {
+        "query_id": 8,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 8,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 8,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 8,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "9": {
+      "1": {
+        "query_id": 9,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 9,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 9,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 9,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "10": {
+      "1": {
+        "query_id": 10,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 10,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 10,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 10,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "11": {
+      "1": {
+        "query_id": 11,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 11,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 11,
+        "k": 10,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "hits": 2,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 11,
+        "k": 20,
+        "precision": 0.15,
+        "recall": 0.3,
+        "f1": 0.2,
+        "hits": 3,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "12": {
+      "1": {
+        "query_id": 12,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 12,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 12,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 12,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "13": {
+      "1": {
+        "query_id": 13,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 13,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 13,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 13,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "14": {
+      "1": {
+        "query_id": 14,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 14,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 14,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 14,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "15": {
+      "1": {
+        "query_id": 15,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 15,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 15,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 15,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "16": {
+      "1": {
+        "query_id": 16,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 16,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 16,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 16,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "17": {
+      "1": {
+        "query_id": 17,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 17,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 17,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 17,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "18": {
+      "1": {
+        "query_id": 18,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 18,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 18,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 18,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "19": {
+      "1": {
+        "query_id": 19,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 19,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 19,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 19,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "20": {
+      "1": {
+        "query_id": 20,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 20,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 20,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 20,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "21": {
+      "1": {
+        "query_id": 21,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 21,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 21,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 21,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "22": {
+      "1": {
+        "query_id": 22,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 22,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 22,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 22,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "23": {
+      "1": {
+        "query_id": 23,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 23,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 23,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 23,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "24": {
+      "1": {
+        "query_id": 24,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 24,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 24,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 24,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "25": {
+      "1": {
+        "query_id": 25,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 25,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 25,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 25,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "26": {
+      "1": {
+        "query_id": 26,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 26,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 26,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 26,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "27": {
+      "1": {
+        "query_id": 27,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 27,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 27,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 27,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "28": {
+      "1": {
+        "query_id": 28,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 28,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 28,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 28,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "29": {
+      "1": {
+        "query_id": 29,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 29,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 29,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 29,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "30": {
+      "1": {
+        "query_id": 30,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 30,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 30,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 30,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "31": {
+      "1": {
+        "query_id": 31,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 31,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 31,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 31,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "32": {
+      "1": {
+        "query_id": 32,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 32,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 32,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 32,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "33": {
+      "1": {
+        "query_id": 33,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 33,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 33,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 33,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "34": {
+      "1": {
+        "query_id": 34,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 34,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 34,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 34,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "35": {
+      "1": {
+        "query_id": 35,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 35,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 35,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 35,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "36": {
+      "1": {
+        "query_id": 36,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 36,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 36,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 36,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "37": {
+      "1": {
+        "query_id": 37,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 37,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 37,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 37,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "38": {
+      "1": {
+        "query_id": 38,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 38,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 38,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 38,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "39": {
+      "1": {
+        "query_id": 39,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 39,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 39,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 39,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "40": {
+      "1": {
+        "query_id": 40,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 40,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 40,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 40,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "41": {
+      "1": {
+        "query_id": 41,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 41,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 41,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 41,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "42": {
+      "1": {
+        "query_id": 42,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 42,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 42,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 42,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "43": {
+      "1": {
+        "query_id": 43,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 43,
+        "k": 5,
+        "precision": 0.4,
+        "recall": 0.2,
+        "f1": 0.2667,
+        "hits": 2,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 43,
+        "k": 10,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "hits": 2,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 43,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "44": {
+      "1": {
+        "query_id": 44,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 44,
+        "k": 5,
+        "precision": 0.4,
+        "recall": 0.2,
+        "f1": 0.2667,
+        "hits": 2,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 44,
+        "k": 10,
+        "precision": 0.3,
+        "recall": 0.3,
+        "f1": 0.3,
+        "hits": 3,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 44,
+        "k": 20,
+        "precision": 0.2,
+        "recall": 0.4,
+        "f1": 0.2667,
+        "hits": 4,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "45": {
+      "1": {
+        "query_id": 45,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 45,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 45,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 45,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "46": {
+      "1": {
+        "query_id": 46,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 46,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 46,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 46,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "47": {
+      "1": {
+        "query_id": 47,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 47,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 47,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 47,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "48": {
+      "1": {
+        "query_id": 48,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 48,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 48,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 48,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "49": {
+      "1": {
+        "query_id": 49,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 49,
+        "k": 5,
+        "precision": 0.6,
+        "recall": 0.3,
+        "f1": 0.4,
+        "hits": 3,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 49,
+        "k": 10,
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4,
+        "hits": 4,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 49,
+        "k": 20,
+        "precision": 0.2,
+        "recall": 0.4,
+        "f1": 0.2667,
+        "hits": 4,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "50": {
+      "1": {
+        "query_id": 50,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 50,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 50,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 50,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "51": {
+      "1": {
+        "query_id": 51,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 51,
+        "k": 5,
+        "precision": 0.4,
+        "recall": 0.2,
+        "f1": 0.2667,
+        "hits": 2,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 51,
+        "k": 10,
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4,
+        "hits": 4,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 51,
+        "k": 20,
+        "precision": 0.35,
+        "recall": 0.7,
+        "f1": 0.4667,
+        "hits": 7,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "52": {
+      "1": {
+        "query_id": 52,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 52,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 52,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 52,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "53": {
+      "1": {
+        "query_id": 53,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 53,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 53,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 53,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "54": {
+      "1": {
+        "query_id": 54,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 54,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 54,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 54,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "55": {
+      "1": {
+        "query_id": 55,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 55,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 55,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 55,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "56": {
+      "1": {
+        "query_id": 56,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 56,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 56,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 56,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "57": {
+      "1": {
+        "query_id": 57,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 57,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 57,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 57,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "58": {
+      "1": {
+        "query_id": 58,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 58,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 58,
+        "k": 10,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "hits": 2,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 58,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "59": {
+      "1": {
+        "query_id": 59,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 59,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 59,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 59,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "60": {
+      "1": {
+        "query_id": 60,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 60,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 60,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 60,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "61": {
+      "1": {
+        "query_id": 61,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 61,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 61,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 61,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "62": {
+      "1": {
+        "query_id": 62,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 62,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 62,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 62,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "63": {
+      "1": {
+        "query_id": 63,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 63,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 63,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 63,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "64": {
+      "1": {
+        "query_id": 64,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 64,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 64,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 64,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "65": {
+      "1": {
+        "query_id": 65,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 65,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 65,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 65,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "66": {
+      "1": {
+        "query_id": 66,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 66,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 66,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 66,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "67": {
+      "1": {
+        "query_id": 67,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 67,
+        "k": 5,
+        "precision": 0.4,
+        "recall": 0.2,
+        "f1": 0.2667,
+        "hits": 2,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 67,
+        "k": 10,
+        "precision": 0.3,
+        "recall": 0.3,
+        "f1": 0.3,
+        "hits": 3,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 67,
+        "k": 20,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333,
+        "hits": 5,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "68": {
+      "1": {
+        "query_id": 68,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 68,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 68,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 68,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "69": {
+      "1": {
+        "query_id": 69,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 69,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 69,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 69,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "70": {
+      "1": {
+        "query_id": 70,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 70,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 70,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 70,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "71": {
+      "1": {
+        "query_id": 71,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 71,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 71,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 71,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "72": {
+      "1": {
+        "query_id": 72,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 72,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 72,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 72,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "73": {
+      "1": {
+        "query_id": 73,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 73,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 73,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 73,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "74": {
+      "1": {
+        "query_id": 74,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 74,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 74,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 74,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "75": {
+      "1": {
+        "query_id": 75,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 75,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 75,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 75,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "76": {
+      "1": {
+        "query_id": 76,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 76,
+        "k": 5,
+        "precision": 0.6,
+        "recall": 0.3,
+        "f1": 0.4,
+        "hits": 3,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 76,
+        "k": 10,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "hits": 5,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 76,
+        "k": 20,
+        "precision": 0.35,
+        "recall": 0.7,
+        "f1": 0.4667,
+        "hits": 7,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "77": {
+      "1": {
+        "query_id": 77,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 77,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 77,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 77,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "78": {
+      "1": {
+        "query_id": 78,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 78,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 78,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 78,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "79": {
+      "1": {
+        "query_id": 79,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 79,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 79,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 79,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "80": {
+      "1": {
+        "query_id": 80,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 80,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 80,
+        "k": 10,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "hits": 2,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 80,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "81": {
+      "1": {
+        "query_id": 81,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 81,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 81,
+        "k": 10,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "hits": 2,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 81,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "82": {
+      "1": {
+        "query_id": 82,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 82,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 82,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 82,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "83": {
+      "1": {
+        "query_id": 83,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 83,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 83,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 83,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "84": {
+      "1": {
+        "query_id": 84,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 84,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 84,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 84,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "85": {
+      "1": {
+        "query_id": 85,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 85,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 85,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 85,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "86": {
+      "1": {
+        "query_id": 86,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 86,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 86,
+        "k": 10,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "hits": 2,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 86,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "87": {
+      "1": {
+        "query_id": 87,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 87,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 87,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 87,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "88": {
+      "1": {
+        "query_id": 88,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 88,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 88,
+        "k": 10,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "hits": 2,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 88,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "89": {
+      "1": {
+        "query_id": 89,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 89,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 89,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 89,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "90": {
+      "1": {
+        "query_id": 90,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 90,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 90,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 90,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "91": {
+      "1": {
+        "query_id": 91,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 91,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 91,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 91,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "92": {
+      "1": {
+        "query_id": 92,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 92,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 92,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 92,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "93": {
+      "1": {
+        "query_id": 93,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 93,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 93,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 93,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "94": {
+      "1": {
+        "query_id": 94,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 94,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 94,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 94,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "95": {
+      "1": {
+        "query_id": 95,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 95,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 95,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 95,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "96": {
+      "1": {
+        "query_id": 96,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 96,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 96,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 96,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "97": {
+      "1": {
+        "query_id": 97,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 97,
+        "k": 5,
+        "precision": 0.6,
+        "recall": 0.3,
+        "f1": 0.4,
+        "hits": 3,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 97,
+        "k": 10,
+        "precision": 0.3,
+        "recall": 0.3,
+        "f1": 0.3,
+        "hits": 3,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 97,
+        "k": 20,
+        "precision": 0.15,
+        "recall": 0.3,
+        "f1": 0.2,
+        "hits": 3,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "98": {
+      "1": {
+        "query_id": 98,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 98,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 98,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 98,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "99": {
+      "1": {
+        "query_id": 99,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 99,
+        "k": 5,
+        "precision": 0.8,
+        "recall": 0.4,
+        "f1": 0.5333,
+        "hits": 4,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 99,
+        "k": 10,
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4,
+        "hits": 4,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 99,
+        "k": 20,
+        "precision": 0.3,
+        "recall": 0.6,
+        "f1": 0.4,
+        "hits": 6,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "100": {
+      "1": {
+        "query_id": 100,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 100,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 100,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 100,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "101": {
+      "1": {
+        "query_id": 101,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 101,
+        "k": 5,
+        "precision": 0.4,
+        "recall": 0.2,
+        "f1": 0.2667,
+        "hits": 2,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 101,
+        "k": 10,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "hits": 2,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 101,
+        "k": 20,
+        "precision": 0.15,
+        "recall": 0.3,
+        "f1": 0.2,
+        "hits": 3,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "102": {
+      "1": {
+        "query_id": 102,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 102,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 102,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 102,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "103": {
+      "1": {
+        "query_id": 103,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 103,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 103,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 103,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "104": {
+      "1": {
+        "query_id": 104,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 104,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 104,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 104,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "105": {
+      "1": {
+        "query_id": 105,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 105,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 105,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 105,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "106": {
+      "1": {
+        "query_id": 106,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 106,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 106,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 106,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "107": {
+      "1": {
+        "query_id": 107,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 107,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 107,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 107,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "108": {
+      "1": {
+        "query_id": 108,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 108,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 108,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 108,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "109": {
+      "1": {
+        "query_id": 109,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 109,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 109,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 109,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "110": {
+      "1": {
+        "query_id": 110,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 110,
+        "k": 5,
+        "precision": 0.4,
+        "recall": 0.2,
+        "f1": 0.2667,
+        "hits": 2,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 110,
+        "k": 10,
+        "precision": 0.3,
+        "recall": 0.3,
+        "f1": 0.3,
+        "hits": 3,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 110,
+        "k": 20,
+        "precision": 0.15,
+        "recall": 0.3,
+        "f1": 0.2,
+        "hits": 3,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "111": {
+      "1": {
+        "query_id": 111,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 111,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 111,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 111,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "112": {
+      "1": {
+        "query_id": 112,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 112,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 112,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 112,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "113": {
+      "1": {
+        "query_id": 113,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 113,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 113,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 113,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "114": {
+      "1": {
+        "query_id": 114,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 114,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 114,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 114,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "115": {
+      "1": {
+        "query_id": 115,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 115,
+        "k": 5,
+        "precision": 0.4,
+        "recall": 0.2,
+        "f1": 0.2667,
+        "hits": 2,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 115,
+        "k": 10,
+        "precision": 0.3,
+        "recall": 0.3,
+        "f1": 0.3,
+        "hits": 3,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 115,
+        "k": 20,
+        "precision": 0.15,
+        "recall": 0.3,
+        "f1": 0.2,
+        "hits": 3,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "116": {
+      "1": {
+        "query_id": 116,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 116,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 116,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 116,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "117": {
+      "1": {
+        "query_id": 117,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 117,
+        "k": 5,
+        "precision": 0.4,
+        "recall": 0.2,
+        "f1": 0.2667,
+        "hits": 2,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 117,
+        "k": 10,
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4,
+        "hits": 4,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 117,
+        "k": 20,
+        "precision": 0.2,
+        "recall": 0.4,
+        "f1": 0.2667,
+        "hits": 4,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "118": {
+      "1": {
+        "query_id": 118,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 118,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 118,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 118,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "119": {
+      "1": {
+        "query_id": 119,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 119,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 119,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 119,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "120": {
+      "1": {
+        "query_id": 120,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 120,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 120,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 120,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "121": {
+      "1": {
+        "query_id": 121,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 121,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 121,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 121,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "122": {
+      "1": {
+        "query_id": 122,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 122,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 122,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 122,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "123": {
+      "1": {
+        "query_id": 123,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 123,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 123,
+        "k": 10,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "hits": 2,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 123,
+        "k": 20,
+        "precision": 0.2,
+        "recall": 0.4,
+        "f1": 0.2667,
+        "hits": 4,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "124": {
+      "1": {
+        "query_id": 124,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 124,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 124,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 124,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "125": {
+      "1": {
+        "query_id": 125,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 125,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 125,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 125,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "126": {
+      "1": {
+        "query_id": 126,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 126,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 126,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 126,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "127": {
+      "1": {
+        "query_id": 127,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 127,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 127,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 127,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "128": {
+      "1": {
+        "query_id": 128,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 128,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 128,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 128,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "129": {
+      "1": {
+        "query_id": 129,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 129,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 129,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 129,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "130": {
+      "1": {
+        "query_id": 130,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 130,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 130,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 130,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "131": {
+      "1": {
+        "query_id": 131,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 131,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 131,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 131,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "132": {
+      "1": {
+        "query_id": 132,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 132,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 132,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 132,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "133": {
+      "1": {
+        "query_id": 133,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 133,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 133,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 133,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "134": {
+      "1": {
+        "query_id": 134,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 134,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 134,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 134,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "135": {
+      "1": {
+        "query_id": 135,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 135,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 135,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 135,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "136": {
+      "1": {
+        "query_id": 136,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 136,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 136,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 136,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "137": {
+      "1": {
+        "query_id": 137,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 137,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 137,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 137,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "138": {
+      "1": {
+        "query_id": 138,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 138,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 138,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 138,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "139": {
+      "1": {
+        "query_id": 139,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 139,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 139,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 139,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "140": {
+      "1": {
+        "query_id": 140,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 140,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 140,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 140,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "141": {
+      "1": {
+        "query_id": 141,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 141,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 141,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 141,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "142": {
+      "1": {
+        "query_id": 142,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 142,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 142,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 142,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "143": {
+      "1": {
+        "query_id": 143,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 143,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 143,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 143,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "144": {
+      "1": {
+        "query_id": 144,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 144,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 144,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 144,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "145": {
+      "1": {
+        "query_id": 145,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 145,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 145,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 145,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "146": {
+      "1": {
+        "query_id": 146,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 146,
+        "k": 5,
+        "precision": 0.4,
+        "recall": 0.2,
+        "f1": 0.2667,
+        "hits": 2,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 146,
+        "k": 10,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "hits": 2,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 146,
+        "k": 20,
+        "precision": 0.2,
+        "recall": 0.4,
+        "f1": 0.2667,
+        "hits": 4,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "147": {
+      "1": {
+        "query_id": 147,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 147,
+        "k": 5,
+        "precision": 0.8,
+        "recall": 0.4,
+        "f1": 0.5333,
+        "hits": 4,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 147,
+        "k": 10,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "hits": 5,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 147,
+        "k": 20,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333,
+        "hits": 5,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "148": {
+      "1": {
+        "query_id": 148,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 148,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 148,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 148,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "149": {
+      "1": {
+        "query_id": 149,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 149,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 149,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 149,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "150": {
+      "1": {
+        "query_id": 150,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 150,
+        "k": 5,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "hits": 5,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 150,
+        "k": 10,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "hits": 5,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 150,
+        "k": 20,
+        "precision": 0.3,
+        "recall": 0.6,
+        "f1": 0.4,
+        "hits": 6,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "151": {
+      "1": {
+        "query_id": 151,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 151,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 151,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 151,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "152": {
+      "1": {
+        "query_id": 152,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 152,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 152,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 152,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "153": {
+      "1": {
+        "query_id": 153,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 153,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 153,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 153,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "154": {
+      "1": {
+        "query_id": 154,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 154,
+        "k": 5,
+        "precision": 0.4,
+        "recall": 0.2,
+        "f1": 0.2667,
+        "hits": 2,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 154,
+        "k": 10,
+        "precision": 0.3,
+        "recall": 0.3,
+        "f1": 0.3,
+        "hits": 3,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 154,
+        "k": 20,
+        "precision": 0.15,
+        "recall": 0.3,
+        "f1": 0.2,
+        "hits": 3,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "155": {
+      "1": {
+        "query_id": 155,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 155,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 155,
+        "k": 10,
+        "precision": 0.3,
+        "recall": 0.3,
+        "f1": 0.3,
+        "hits": 3,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 155,
+        "k": 20,
+        "precision": 0.2,
+        "recall": 0.4,
+        "f1": 0.2667,
+        "hits": 4,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "156": {
+      "1": {
+        "query_id": 156,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 156,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 156,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 156,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "157": {
+      "1": {
+        "query_id": 157,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 157,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 157,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 157,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "158": {
+      "1": {
+        "query_id": 158,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 158,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 158,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 158,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "159": {
+      "1": {
+        "query_id": 159,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 159,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 159,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 159,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "160": {
+      "1": {
+        "query_id": 160,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 160,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 160,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 160,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "161": {
+      "1": {
+        "query_id": 161,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 161,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 161,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 161,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "162": {
+      "1": {
+        "query_id": 162,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 162,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 162,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 162,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "163": {
+      "1": {
+        "query_id": 163,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 163,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 163,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 163,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "164": {
+      "1": {
+        "query_id": 164,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 164,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 164,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 164,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "165": {
+      "1": {
+        "query_id": 165,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 165,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 165,
+        "k": 10,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "hits": 2,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 165,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "166": {
+      "1": {
+        "query_id": 166,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 166,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 166,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 166,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "167": {
+      "1": {
+        "query_id": 167,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 167,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 167,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 167,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "168": {
+      "1": {
+        "query_id": 168,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 168,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 168,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 168,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "169": {
+      "1": {
+        "query_id": 169,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 169,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 169,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 169,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "170": {
+      "1": {
+        "query_id": 170,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 170,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 170,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 170,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "171": {
+      "1": {
+        "query_id": 171,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 171,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 171,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 171,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "172": {
+      "1": {
+        "query_id": 172,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 172,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 172,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 172,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "173": {
+      "1": {
+        "query_id": 173,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 173,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 173,
+        "k": 10,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "hits": 2,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 173,
+        "k": 20,
+        "precision": 0.15,
+        "recall": 0.3,
+        "f1": 0.2,
+        "hits": 3,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "174": {
+      "1": {
+        "query_id": 174,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 174,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 174,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 174,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "175": {
+      "1": {
+        "query_id": 175,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 175,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 175,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 175,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "176": {
+      "1": {
+        "query_id": 176,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 176,
+        "k": 5,
+        "precision": 0.4,
+        "recall": 0.2,
+        "f1": 0.2667,
+        "hits": 2,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 176,
+        "k": 10,
+        "precision": 0.3,
+        "recall": 0.3,
+        "f1": 0.3,
+        "hits": 3,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 176,
+        "k": 20,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333,
+        "hits": 5,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "177": {
+      "1": {
+        "query_id": 177,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 177,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 177,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 177,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "178": {
+      "1": {
+        "query_id": 178,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 178,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 178,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 178,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "179": {
+      "1": {
+        "query_id": 179,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 179,
+        "k": 5,
+        "precision": 0.4,
+        "recall": 0.2,
+        "f1": 0.2667,
+        "hits": 2,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 179,
+        "k": 10,
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.2,
+        "hits": 2,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 179,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "180": {
+      "1": {
+        "query_id": 180,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 180,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 180,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 180,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "181": {
+      "1": {
+        "query_id": 181,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 181,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 181,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 181,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "182": {
+      "1": {
+        "query_id": 182,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 182,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 182,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 182,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "183": {
+      "1": {
+        "query_id": 183,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 183,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 183,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 183,
+        "k": 20,
+        "precision": 0.15,
+        "recall": 0.3,
+        "f1": 0.2,
+        "hits": 3,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "184": {
+      "1": {
+        "query_id": 184,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 184,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 184,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 184,
+        "k": 20,
+        "precision": 0.1,
+        "recall": 0.2,
+        "f1": 0.1333,
+        "hits": 2,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "185": {
+      "1": {
+        "query_id": 185,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 185,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 185,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 185,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "186": {
+      "1": {
+        "query_id": 186,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 186,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 186,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 186,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "187": {
+      "1": {
+        "query_id": 187,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 187,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 187,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 187,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "188": {
+      "1": {
+        "query_id": 188,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 188,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 188,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 188,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "189": {
+      "1": {
+        "query_id": 189,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 189,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 189,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 189,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "190": {
+      "1": {
+        "query_id": 190,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 190,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 190,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 190,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "191": {
+      "1": {
+        "query_id": 191,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 191,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 191,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 191,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "192": {
+      "1": {
+        "query_id": 192,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 192,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 192,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 192,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "193": {
+      "1": {
+        "query_id": 193,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 193,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 193,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 193,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "194": {
+      "1": {
+        "query_id": 194,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 194,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 194,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 194,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "195": {
+      "1": {
+        "query_id": 195,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 195,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 195,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 195,
+        "k": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "196": {
+      "1": {
+        "query_id": 196,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 196,
+        "k": 5,
+        "precision": 0.8,
+        "recall": 0.4,
+        "f1": 0.5333,
+        "hits": 4,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 196,
+        "k": 10,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "hits": 5,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 196,
+        "k": 20,
+        "precision": 0.35,
+        "recall": 0.7,
+        "f1": 0.4667,
+        "hits": 7,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "197": {
+      "1": {
+        "query_id": 197,
+        "k": 1,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "hits": 1,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 197,
+        "k": 5,
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.1333,
+        "hits": 1,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 197,
+        "k": 10,
+        "precision": 0.1,
+        "recall": 0.1,
+        "f1": 0.1,
+        "hits": 1,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 197,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    },
+    "198": {
+      "1": {
+        "query_id": 198,
+        "k": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 1,
+        "relevant": 10
+      },
+      "5": {
+        "query_id": 198,
+        "k": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 5,
+        "relevant": 10
+      },
+      "10": {
+        "query_id": 198,
+        "k": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "hits": 0,
+        "retrieved": 10,
+        "relevant": 10
+      },
+      "20": {
+        "query_id": 198,
+        "k": 20,
+        "precision": 0.05,
+        "recall": 0.1,
+        "f1": 0.0667,
+        "hits": 1,
+        "retrieved": 20,
+        "relevant": 10
+      }
+    }
+  }
+}
