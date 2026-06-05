@@ -114,7 +114,7 @@ class TFIDFConfig:
     Parameters that control TF-IDF vectorization.
     Centralizing these avoids magic numbers buried in vectorizer code.
     """
-    max_features: int = 10_000     # vocabulary size cap
+    max_features: int = 15_000     # vocabulary size cap
     min_df_count: int = 2                # ignore terms appearing in fewer than N docs
     max_df_percent: float = 0.95           # ignore terms appearing in more than 95% of docs
     sublinear_tf: bool = True      # apply log normalization to TF: 1 + log(tf)

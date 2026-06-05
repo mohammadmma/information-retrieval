@@ -1,6 +1,6 @@
 {
   "total_documents": 198,
-  "avg_keywords_per_doc": 15.28,
+  "avg_keywords_per_doc": 15.59,
   "documents": {
     "1": {
       "doc_id": 1,
@@ -8,6 +8,10 @@
         [
           "alinea",
           19.747915
+        ],
+        [
+          "balloon",
+          19.069014
         ],
         [
           "purée",
@@ -50,68 +54,72 @@
           9.663382
         ],
         [
+          "centerpiece",
+          9.374169
+        ],
+        [
+          "dashi",
+          9.374169
+        ],
+        [
+          "plating",
+          9.374169
+        ],
+        [
+          "laser",
+          9.374169
+        ],
+        [
+          "redhead",
+          9.374169
+        ],
+        [
+          "principal",
+          9.374169
+        ],
+        [
+          "semester",
+          9.086487
+        ],
+        [
+          "flatter",
+          9.086487
+        ],
+        [
+          "introductory",
+          9.086487
+        ],
+        [
+          "baste",
+          9.086487
+        ],
+        [
+          "incongruous",
+          9.086487
+        ],
+        [
+          "gel",
+          9.086487
+        ],
+        [
+          "sob",
+          9.086487
+        ],
+        [
+          "sequence",
+          9.086487
+        ],
+        [
           "professor",
           8.863344
         ],
         [
           "cleanser",
           8.863344
-        ],
-        [
-          "tentacle",
-          8.863344
-        ],
-        [
-          "shrivel",
-          8.863344
-        ],
-        [
-          "immaculately",
-          8.863344
-        ],
-        [
-          "fatigue",
-          8.863344
-        ],
-        [
-          "collective",
-          8.681022
-        ],
-        [
-          "demonstrate",
-          8.681022
-        ],
-        [
-          "raviolo",
-          8.681022
-        ],
-        [
-          "precede",
-          8.681022
-        ],
-        [
-          "licorice",
-          8.526871
-        ],
-        [
-          "inventory",
-          8.526871
-        ],
-        [
-          "constitute",
-          8.526871
-        ],
-        [
-          "unconventional",
-          8.526871
-        ],
-        [
-          "oversee",
-          8.526871
         ]
       ],
-      "keyword_count": 26,
-      "total_unique_terms": 260
+      "keyword_count": 28,
+      "total_unique_terms": 275
     },
     "2": {
       "doc_id": 2,
@@ -141,6 +149,10 @@
           9.742848
         ],
         [
+          "harbor",
+          9.086487
+        ],
+        [
           "meat",
           9.032369
         ],
@@ -167,18 +179,26 @@
         [
           "techno",
           7.764731
-        ],
-        [
-          "brunch",
-          7.740363
         ]
       ],
       "keyword_count": 14,
-      "total_unique_terms": 132
+      "total_unique_terms": 133
     },
     "3": {
       "doc_id": 3,
       "(keyword, score)": [
+        [
+          "spatula",
+          9.374169
+        ],
+        [
+          "flourish",
+          9.374169
+        ],
+        [
+          "comical",
+          9.086487
+        ],
         [
           "barn",
           8.681022
@@ -202,18 +222,10 @@
         [
           "maximum",
           7.477049
-        ],
-        [
-          "publican",
-          7.253906
-        ],
-        [
-          "kink",
-          7.140577
         ]
       ],
-      "keyword_count": 8,
-      "total_unique_terms": 79
+      "keyword_count": 9,
+      "total_unique_terms": 82
     },
     "4": {
       "doc_id": 4,
@@ -286,6 +298,10 @@
           11.009672
         ],
         [
+          "cancer",
+          9.086487
+        ],
+        [
           "alinea",
           8.275557
         ],
@@ -300,14 +316,10 @@
         [
           "wary",
           7.381739
-        ],
-        [
-          "compromise",
-          7.381739
         ]
       ],
       "keyword_count": 6,
-      "total_unique_terms": 55
+      "total_unique_terms": 56
     },
     "6": {
       "doc_id": 6,
@@ -321,6 +333,14 @@
           9.530039
         ],
         [
+          "goi",
+          9.374169
+        ],
+        [
+          "coversations",
+          9.374169
+        ],
+        [
           "employee",
           9.329134
         ],
@@ -331,6 +351,10 @@
         [
           "30pm",
           9.160242
+        ],
+        [
+          "foodthe",
+          9.086487
         ],
         [
           "cobbler",
@@ -363,22 +387,10 @@
         [
           "rib",
           7.926422
-        ],
-        [
-          "twin",
-          7.907832
-        ],
-        [
-          "anchor",
-          7.907832
-        ],
-        [
-          "middle",
-          7.852767
         ]
       ],
       "keyword_count": 16,
-      "total_unique_terms": 156
+      "total_unique_terms": 159
     },
     "7": {
       "doc_id": 7,
@@ -416,6 +428,14 @@
           9.530039
         ],
         [
+          "infinitesimally",
+          9.374169
+        ],
+        [
+          "scampi",
+          9.374169
+        ],
+        [
           "resound",
           8.863344
         ],
@@ -446,18 +466,10 @@
         [
           "granny",
           8.275557
-        ],
-        [
-          "orange",
-          8.240513
-        ],
-        [
-          "serviceable",
-          8.170196
         ]
       ],
       "keyword_count": 18,
-      "total_unique_terms": 177
+      "total_unique_terms": 179
     },
     "8": {
       "doc_id": 8,
@@ -530,6 +542,10 @@
           10.479534
         ],
         [
+          "off",
+          9.374169
+        ],
+        [
           "overcook",
           9.317335
         ],
@@ -548,14 +564,10 @@
         [
           "incredibly",
           7.867685
-        ],
-        [
-          "flavoring",
-          7.639568
         ]
       ],
       "keyword_count": 7,
-      "total_unique_terms": 68
+      "total_unique_terms": 69
     },
     "10": {
       "doc_id": 10,
@@ -567,6 +579,10 @@
         [
           "fiance",
           20.040488
+        ],
+        [
+          "shawn",
+          19.672747
         ],
         [
           "bourbon",
@@ -617,8 +633,20 @@
           9.389395
         ],
         [
+          "skeeve",
+          9.374169
+        ],
+        [
+          "jagermeister",
+          9.374169
+        ],
+        [
           "polenta",
           9.352982
+        ],
+        [
+          "slagel",
+          9.086487
         ],
         [
           "longman",
@@ -627,26 +655,10 @@
         [
           "seller",
           8.39334
-        ],
-        [
-          "rare",
-          8.390101
-        ],
-        [
-          "taste",
-          8.372491
-        ],
-        [
-          "highly",
-          8.331473
-        ],
-        [
-          "request",
-          8.310409
         ]
       ],
       "keyword_count": 21,
-      "total_unique_terms": 201
+      "total_unique_terms": 205
     },
     "11": {
       "doc_id": 11,
@@ -684,6 +696,22 @@
           9.925971
         ],
         [
+          "giveaway",
+          9.374169
+        ],
+        [
+          "pursuit",
+          9.374169
+        ],
+        [
+          "mesquite",
+          9.086487
+        ],
+        [
+          "interim",
+          9.086487
+        ],
+        [
           "ribs",
           8.744282
         ],
@@ -718,22 +746,10 @@
         [
           "fair",
           8.509833
-        ],
-        [
-          "involved",
-          8.275557
-        ],
-        [
-          "opener",
-          8.170196
-        ],
-        [
-          "gulp",
-          8.170196
         ]
       ],
-      "keyword_count": 20,
-      "total_unique_terms": 200
+      "keyword_count": 21,
+      "total_unique_terms": 204
     },
     "12": {
       "doc_id": 12,
@@ -792,6 +808,10 @@
         [
           "lavender",
           16.032492
+        ],
+        [
+          "passionfruit",
+          15.871848
         ],
         [
           "pillow",
@@ -886,20 +906,20 @@
           9.430088
         ],
         [
-          "lime",
-          9.270945
+          "liquify",
+          9.374169
         ],
         [
-          "twist",
-          9.259543
+          "dehydrate",
+          9.374169
         ],
         [
-          "olive",
-          9.233342
+          "disc",
+          9.374169
         ]
       ],
-      "keyword_count": 27,
-      "total_unique_terms": 267
+      "keyword_count": 28,
+      "total_unique_terms": 274
     },
     "14": {
       "doc_id": 14,
@@ -907,6 +927,10 @@
         [
           "encapsulate",
           18.600722
+        ],
+        [
+          "sturgeon",
+          15.38476
         ],
         [
           "alinea",
@@ -917,12 +941,28 @@
           9.919255
         ],
         [
+          "tedious",
+          9.374169
+        ],
+        [
           "money",
           9.171404
         ],
         [
           "truffle",
           9.102136
+        ],
+        [
+          "earl",
+          9.086487
+        ],
+        [
+          "gastronomy",
+          9.086487
+        ],
+        [
+          "gel",
+          9.086487
         ],
         [
           "husband",
@@ -963,34 +1003,18 @@
         [
           "gimmicky",
           8.170196
-        ],
-        [
-          "pair",
-          8.167416
-        ],
-        [
-          "gum",
-          7.907832
-        ],
-        [
-          "explain",
-          7.83798
-        ],
-        [
-          "dot",
-          7.833724
-        ],
-        [
-          "mouth",
-          7.793252
         ]
       ],
       "keyword_count": 20,
-      "total_unique_terms": 192
+      "total_unique_terms": 197
     },
     "15": {
       "doc_id": 15,
       "(keyword, score)": [
+        [
+          "maria",
+          15.006945
+        ],
         [
           "lobster",
           13.463592
@@ -1020,6 +1044,30 @@
           10.717024
         ],
         [
+          "perplexed",
+          9.374169
+        ],
+        [
+          "napoleon",
+          9.374169
+        ],
+        [
+          "melange",
+          9.374169
+        ],
+        [
+          "infuriate",
+          9.086487
+        ],
+        [
+          "baba",
+          9.086487
+        ],
+        [
+          "tact",
+          9.086487
+        ],
+        [
           "uni",
           8.948953
         ],
@@ -1034,34 +1082,10 @@
         [
           "resource",
           8.681022
-        ],
-        [
-          "gullet",
-          8.681022
-        ],
-        [
-          "chewy",
-          8.623003
-        ],
-        [
-          "tube",
-          8.526871
-        ],
-        [
-          "nutshell",
-          8.526871
-        ],
-        [
-          "stomach",
-          8.480889
-        ],
-        [
-          "effectively",
-          8.39334
         ]
       ],
-      "keyword_count": 17,
-      "total_unique_terms": 166
+      "keyword_count": 18,
+      "total_unique_terms": 173
     },
     "16": {
       "doc_id": 16,
@@ -1126,6 +1150,10 @@
           16.613741
         ],
         [
+          "12oz",
+          15.38476
+        ],
+        [
           "fuck",
           13.686179
         ],
@@ -1150,8 +1178,24 @@
           9.585243
         ],
         [
+          "unorganized",
+          9.086487
+        ],
+        [
+          "sacrilege",
+          9.086487
+        ],
+        [
+          "prohibition",
+          9.086487
+        ],
+        [
           "cuisine",
           8.911534
+        ],
+        [
+          "seldom",
+          8.863344
         ],
         [
           "haw",
@@ -1184,30 +1228,10 @@
         [
           "mexican",
           8.517146
-        ],
-        [
-          "monday",
-          8.431399
-        ],
-        [
-          "throw",
-          8.310409
-        ],
-        [
-          "origin",
-          8.275557
-        ],
-        [
-          "strategy",
-          8.275557
-        ],
-        [
-          "gangster",
-          8.170196
         ]
       ],
       "keyword_count": 21,
-      "total_unique_terms": 204
+      "total_unique_terms": 209
     },
     "18": {
       "doc_id": 18,
@@ -1223,6 +1247,30 @@
         [
           "amuse",
           11.618145
+        ],
+        [
+          "alteration",
+          9.374169
+        ],
+        [
+          "bridesmaid",
+          9.374169
+        ],
+        [
+          "gown",
+          9.374169
+        ],
+        [
+          "elevated",
+          9.086487
+        ],
+        [
+          "chanterelle",
+          9.086487
+        ],
+        [
+          "repertoire",
+          9.086487
         ],
         [
           "lightness",
@@ -1247,30 +1295,10 @@
         [
           "peach",
           8.403755
-        ],
-        [
-          "longman",
-          8.39334
-        ],
-        [
-          "bouche",
-          8.39334
-        ],
-        [
-          "daikon",
-          8.39334
-        ],
-        [
-          "darker",
-          8.170196
-        ],
-        [
-          "groan",
-          8.170196
         ]
       ],
-      "keyword_count": 14,
-      "total_unique_terms": 138
+      "keyword_count": 15,
+      "total_unique_terms": 144
     },
     "19": {
       "doc_id": 19,
@@ -1278,6 +1306,10 @@
         [
           "dad",
           15.557265
+        ],
+        [
+          "airline",
+          15.38476
         ],
         [
           "pqm",
@@ -1324,6 +1356,22 @@
           9.426608
         ],
         [
+          "tl",
+          9.086487
+        ],
+        [
+          "restrict",
+          9.086487
+        ],
+        [
+          "credibility",
+          9.086487
+        ],
+        [
+          "architecturally",
+          9.086487
+        ],
+        [
           "depaul",
           8.863344
         ],
@@ -1358,26 +1406,10 @@
         [
           "realm",
           8.526871
-        ],
-        [
-          "din",
-          8.445951
-        ],
-        [
-          "document",
-          8.39334
-        ],
-        [
-          "ladle",
-          8.39334
-        ],
-        [
-          "enclose",
-          8.39334
         ]
       ],
-      "keyword_count": 25,
-      "total_unique_terms": 247
+      "keyword_count": 26,
+      "total_unique_terms": 252
     },
     "20": {
       "doc_id": 20,
@@ -1439,20 +1471,20 @@
           9.852121
         ],
         [
-          "color",
-          9.329134
+          "claimed",
+          9.374169
         ],
         [
-          "list",
-          9.135937
+          "enable",
+          9.374169
         ],
         [
-          "number",
-          9.129569
+          "aggravation",
+          9.374169
         ]
       ],
       "keyword_count": 17,
-      "total_unique_terms": 161
+      "total_unique_terms": 166
     },
     "21": {
       "doc_id": 21,
@@ -1470,8 +1502,28 @@
           9.65501
         ],
         [
+          "stocked",
+          9.374169
+        ],
+        [
+          "furnish",
+          9.374169
+        ],
+        [
+          "whistler",
+          9.374169
+        ],
+        [
+          "blacker",
+          9.374169
+        ],
+        [
           "wear",
           9.214689
+        ],
+        [
+          "pantry",
+          9.086487
         ],
         [
           "shebang",
@@ -1488,30 +1540,10 @@
         [
           "longman",
           8.39334
-        ],
-        [
-          "instruct",
-          8.39334
-        ],
-        [
-          "eagle",
-          8.074886
-        ],
-        [
-          "overhead",
-          8.074886
-        ],
-        [
-          "imaginative",
-          8.074886
-        ],
-        [
-          "kitschy",
-          7.764731
         ]
       ],
       "keyword_count": 13,
-      "total_unique_terms": 125
+      "total_unique_terms": 130
     },
     "22": {
       "doc_id": 22,
@@ -1521,8 +1553,20 @@
           29.501942
         ],
         [
+          "device",
+          19.069014
+        ],
+        [
           "gastro",
           15.799072
+        ],
+        [
+          "artistry",
+          15.38476
+        ],
+        [
+          "gastronomy",
+          15.38476
         ],
         [
           "aspect",
@@ -1565,40 +1609,32 @@
           9.804423
         ],
         [
-          "fix",
-          9.236967
+          "unmarked",
+          9.374169
         ],
         [
-          "word",
-          9.166714
+          "avant",
+          9.374169
         ],
         [
-          "enter",
-          8.920811
+          "garde",
+          9.374169
         ],
         [
-          "professor",
-          8.863344
+          "profound",
+          9.374169
         ],
         [
-          "chair",
-          8.856911
+          "irrelevant",
+          9.374169
         ],
         [
-          "art",
-          8.839089
-        ],
-        [
-          "describe",
-          8.727601
-        ],
-        [
-          "thicken",
-          8.681022
+          "mcgee",
+          9.374169
         ]
       ],
-      "keyword_count": 20,
-      "total_unique_terms": 195
+      "keyword_count": 21,
+      "total_unique_terms": 207
     },
     "23": {
       "doc_id": 23,
@@ -1656,6 +1692,10 @@
           9.097136
         ],
         [
+          "temporary",
+          9.086487
+        ],
+        [
           "ingredient",
           8.957347
         ],
@@ -1694,21 +1734,25 @@
         [
           "accommodation",
           8.275557
-        ],
-        [
-          "react",
-          8.275557
         ]
       ],
       "keyword_count": 24,
-      "total_unique_terms": 239
+      "total_unique_terms": 240
     },
     "24": {
       "doc_id": 24,
       "(keyword, score)": [
         [
+          "chargrilled",
+          15.871848
+        ],
+        [
           "acme",
           15.491408
+        ],
+        [
+          "shadow",
+          9.086487
         ],
         [
           "oyster",
@@ -1721,18 +1765,10 @@
         [
           "decline",
           6.861864
-        ],
-        [
-          "politely",
-          6.666119
-        ],
-        [
-          "trip",
-          6.525461
         ]
       ],
       "keyword_count": 6,
-      "total_unique_terms": 53
+      "total_unique_terms": 55
     },
     "25": {
       "doc_id": 25,
@@ -1766,6 +1802,18 @@
           9.590969
         ],
         [
+          "pittsburgh",
+          9.374169
+        ],
+        [
+          "iphones",
+          9.374169
+        ],
+        [
+          "urbanspoon",
+          9.086487
+        ],
+        [
           "battery",
           8.681022
         ],
@@ -1792,45 +1840,37 @@
         [
           "pizza",
           7.740346
-        ],
-        [
-          "week",
-          7.593675
-        ],
-        [
-          "tiny",
-          7.321699
         ]
       ],
-      "keyword_count": 16,
-      "total_unique_terms": 158
+      "keyword_count": 17,
+      "total_unique_terms": 161
     },
     "26": {
       "doc_id": 26,
       "(keyword, score)": [
         [
-          "lowdown",
-          8.863344
+          "kay",
+          9.374169
         ],
         [
-          "sauvignon",
-          8.170196
+          "vecchio",
+          9.374169
         ],
         [
-          "asiago",
-          8.170196
+          "occhi",
+          9.374169
         ],
         [
-          "half",
-          8.024874
+          "fumo",
+          9.086487
         ],
         [
-          "cabernet",
-          7.764731
+          "campania",
+          9.086487
         ]
       ],
       "keyword_count": 5,
-      "total_unique_terms": 43
+      "total_unique_terms": 48
     },
     "27": {
       "doc_id": 27,
@@ -1862,6 +1902,18 @@
         [
           "combination",
           9.124972
+        ],
+        [
+          "lipitor",
+          9.086487
+        ],
+        [
+          "housing",
+          9.086487
+        ],
+        [
+          "laziness",
+          9.086487
         ],
         [
           "apologize",
@@ -1906,22 +1958,18 @@
         [
           "foundation",
           8.170196
-        ],
-        [
-          "wait",
-          8.155874
-        ],
-        [
-          "standing",
-          7.987875
         ]
       ],
-      "keyword_count": 20,
-      "total_unique_terms": 199
+      "keyword_count": 21,
+      "total_unique_terms": 202
     },
     "28": {
       "doc_id": 28,
       "(keyword, score)": [
+        [
+          "digestif",
+          9.086487
+        ],
         [
           "veal",
           8.996921
@@ -1941,18 +1989,18 @@
         [
           "sp",
           7.337287
-        ],
-        [
-          "ticket",
-          6.313898
         ]
       ],
       "keyword_count": 6,
-      "total_unique_terms": 54
+      "total_unique_terms": 55
     },
     "29": {
       "doc_id": 29,
       "(keyword, score)": [
+        [
+          "pulp",
+          9.086487
+        ],
         [
           "poach",
           9.016495
@@ -1980,14 +2028,10 @@
         [
           "greeted",
           7.176945
-        ],
-        [
-          "sourdough",
-          7.140577
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 75
+      "total_unique_terms": 76
     },
     "30": {
       "doc_id": 30,
@@ -2069,20 +2113,20 @@
           9.37717
         ],
         [
-          "alcohol",
-          9.352982
+          "upsetting",
+          9.374169
         ],
         [
-          "glass",
-          9.152688
+          "purposefully",
+          9.374169
         ],
         [
-          "sadly",
-          9.138944
+          "correlate",
+          9.374169
         ]
       ],
       "keyword_count": 22,
-      "total_unique_terms": 212
+      "total_unique_terms": 217
     },
     "31": {
       "doc_id": 31,
@@ -2090,6 +2134,10 @@
         [
           "chowder",
           13.389124
+        ],
+        [
+          "summery",
+          9.374169
         ],
         [
           "seafoody",
@@ -2116,8 +2164,8 @@
           6.80922
         ]
       ],
-      "keyword_count": 7,
-      "total_unique_terms": 70
+      "keyword_count": 8,
+      "total_unique_terms": 71
     },
     "32": {
       "doc_id": 32,
@@ -2129,6 +2177,10 @@
         [
           "sommelier",
           16.295161
+        ],
+        [
+          "salsify",
+          15.871848
         ],
         [
           "twenty",
@@ -2175,12 +2227,40 @@
           9.414113
         ],
         [
+          "harmonious",
+          9.374169
+        ],
+        [
           "soy",
           9.329134
         ],
         [
           "wine",
           9.276527
+        ],
+        [
+          "prim",
+          9.086487
+        ],
+        [
+          "spelling",
+          9.086487
+        ],
+        [
+          "porcelain",
+          9.086487
+        ],
+        [
+          "dangle",
+          9.086487
+        ],
+        [
+          "pierogi",
+          9.086487
+        ],
+        [
+          "metropolitan",
+          9.086487
         ],
         [
           "24th",
@@ -2193,46 +2273,18 @@
         [
           "clad",
           8.863344
-        ],
-        [
-          "dialogue",
-          8.863344
-        ],
-        [
-          "spew",
-          8.863344
-        ],
-        [
-          "milk",
-          8.702883
-        ],
-        [
-          "15th",
-          8.681022
-        ],
-        [
-          "jeff",
-          8.681022
-        ],
-        [
-          "deliberate",
-          8.526871
-        ],
-        [
-          "taunt",
-          8.526871
-        ],
-        [
-          "china",
-          8.526871
         ]
       ],
       "keyword_count": 26,
-      "total_unique_terms": 252
+      "total_unique_terms": 260
     },
     "33": {
       "doc_id": 33,
       "(keyword, score)": [
+        [
+          "pole",
+          15.38476
+        ],
         [
           "pizza",
           9.988685
@@ -2252,14 +2304,10 @@
         [
           "ashland",
           8.863344
-        ],
-        [
-          "fullerton",
-          8.681022
         ]
       ],
       "keyword_count": 6,
-      "total_unique_terms": 58
+      "total_unique_terms": 59
     },
     "34": {
       "doc_id": 34,
@@ -2341,6 +2389,14 @@
         [
           "flavour",
           17.768237
+        ],
+        [
+          "madeira",
+          15.38476
+        ],
+        [
+          "balloon",
+          15.38476
         ],
         [
           "savoury",
@@ -2429,14 +2485,10 @@
         [
           "foie",
           9.788818
-        ],
-        [
-          "bright",
-          9.727797
         ]
       ],
-      "keyword_count": 26,
-      "total_unique_terms": 256
+      "keyword_count": 27,
+      "total_unique_terms": 262
     },
     "37": {
       "doc_id": 37,
@@ -2446,8 +2498,20 @@
           17.367186
         ],
         [
+          "critically",
+          9.374169
+        ],
+        [
           "course",
           9.341016
+        ],
+        [
+          "explanatory",
+          9.086487
+        ],
+        [
+          "consciousness",
+          9.086487
         ],
         [
           "wonka",
@@ -2484,18 +2548,10 @@
         [
           "assessment",
           8.275557
-        ],
-        [
-          "acclaim",
-          8.074886
-        ],
-        [
-          "appreciation",
-          7.907832
         ]
       ],
-      "keyword_count": 13,
-      "total_unique_terms": 128
+      "keyword_count": 14,
+      "total_unique_terms": 131
     },
     "38": {
       "doc_id": 38,
@@ -2521,6 +2577,10 @@
           10.82809
         ],
         [
+          "campbell",
+          9.374169
+        ],
+        [
           "undecided",
           8.863344
         ],
@@ -2543,14 +2603,10 @@
         [
           "excellent",
           8.003525
-        ],
-        [
-          "soften",
-          7.987875
         ]
       ],
       "keyword_count": 12,
-      "total_unique_terms": 114
+      "total_unique_terms": 115
     },
     "39": {
       "doc_id": 39,
@@ -2570,6 +2626,10 @@
         [
           "reduction",
           15.691428
+        ],
+        [
+          "tabletop",
+          15.38476
         ],
         [
           "entirety",
@@ -2652,8 +2712,8 @@
           9.836072
         ]
       ],
-      "keyword_count": 24,
-      "total_unique_terms": 238
+      "keyword_count": 25,
+      "total_unique_terms": 248
     },
     "40": {
       "doc_id": 40,
@@ -2751,6 +2811,14 @@
           9.389395
         ],
         [
+          "disc",
+          9.374169
+        ],
+        [
+          "engineer",
+          9.374169
+        ],
+        [
           "bite",
           9.347657
         ],
@@ -2765,18 +2833,10 @@
         [
           "dip",
           9.228954
-        ],
-        [
-          "miso",
-          9.016495
-        ],
-        [
-          "basil",
-          8.987218
         ]
       ],
       "keyword_count": 29,
-      "total_unique_terms": 284
+      "total_unique_terms": 287
     },
     "41": {
       "doc_id": 41,
@@ -2842,6 +2902,26 @@
           9.757992
         ],
         [
+          "ploy",
+          9.374169
+        ],
+        [
+          "agency",
+          9.374169
+        ],
+        [
+          "standalone",
+          9.086487
+        ],
+        [
+          "sturgeon",
+          9.086487
+        ],
+        [
+          "overpowers",
+          9.086487
+        ],
+        [
           "poor",
           8.902307
         ],
@@ -2860,26 +2940,10 @@
         [
           "ridiculous",
           8.727601
-        ],
-        [
-          "straight",
-          8.654504
-        ],
-        [
-          "oyster",
-          8.639302
-        ],
-        [
-          "suspicion",
-          8.526871
-        ],
-        [
-          "pancake",
-          8.459502
         ]
       ],
-      "keyword_count": 24,
-      "total_unique_terms": 237
+      "keyword_count": 25,
+      "total_unique_terms": 242
     },
     "42": {
       "doc_id": 42,
@@ -2899,6 +2963,42 @@
         [
           "tax",
           9.868323
+        ],
+        [
+          "sunglasses",
+          9.374169
+        ],
+        [
+          "gander",
+          9.374169
+        ],
+        [
+          "traverse",
+          9.086487
+        ],
+        [
+          "haircut",
+          9.086487
+        ],
+        [
+          "converge",
+          9.086487
+        ],
+        [
+          "auto",
+          9.086487
+        ],
+        [
+          "diversify",
+          9.086487
+        ],
+        [
+          "murder",
+          9.086487
+        ],
+        [
+          "yang",
+          9.086487
         ],
         [
           "tacos",
@@ -2923,42 +3023,10 @@
         [
           "strategy",
           8.275557
-        ],
-        [
-          "value",
-          8.275557
-        ],
-        [
-          "inn",
-          8.170196
-        ],
-        [
-          "oasis",
-          8.074886
-        ],
-        [
-          "define",
-          8.074886
-        ],
-        [
-          "afternoon",
-          8.013646
-        ],
-        [
-          "reflection",
-          7.987875
-        ],
-        [
-          "garage",
-          7.987875
-        ],
-        [
-          "pen",
-          7.764731
         ]
       ],
-      "keyword_count": 18,
-      "total_unique_terms": 178
+      "keyword_count": 19,
+      "total_unique_terms": 187
     },
     "43": {
       "doc_id": 43,
@@ -2976,28 +3044,32 @@
           11.363695
         ],
         [
+          "chargrilled",
+          9.374169
+        ],
+        [
+          "dragos",
+          9.374169
+        ],
+        [
           "juicier",
           8.275557
         ],
         [
           "boy",
           7.842895
-        ],
-        [
-          "crab",
-          7.604546
-        ],
-        [
-          "festival",
-          7.58241
         ]
       ],
       "keyword_count": 7,
-      "total_unique_terms": 67
+      "total_unique_terms": 69
     },
     "44": {
       "doc_id": 44,
       "(keyword, score)": [
+        [
+          "chargrilled",
+          15.871848
+        ],
         [
           "acme",
           15.491408
@@ -3011,24 +3083,20 @@
           9.823596
         ],
         [
+          "reagan",
+          9.374169
+        ],
+        [
           "craw",
           8.681022
         ],
         [
           "decide",
           7.799919
-        ],
-        [
-          "puppy",
-          7.639568
-        ],
-        [
-          "half",
-          7.057428
         ]
       ],
       "keyword_count": 7,
-      "total_unique_terms": 61
+      "total_unique_terms": 63
     },
     "45": {
       "doc_id": 45,
@@ -3058,8 +3126,32 @@
           10.209898
         ],
         [
+          "misunderstand",
+          9.374169
+        ],
+        [
           "return",
           9.216073
+        ],
+        [
+          "acknowledgement",
+          9.086487
+        ],
+        [
+          "profess",
+          9.086487
+        ],
+        [
+          "scoff",
+          9.086487
+        ],
+        [
+          "unsurprisingly",
+          9.086487
+        ],
+        [
+          "oregano",
+          9.086487
         ],
         [
           "jumble",
@@ -3088,34 +3180,18 @@
         [
           "appal",
           8.39334
-        ],
-        [
-          "chuckle",
-          8.275557
-        ],
-        [
-          "glare",
-          8.275557
-        ],
-        [
-          "fussy",
-          8.275557
-        ],
-        [
-          "wine",
-          8.216992
-        ],
-        [
-          "organization",
-          8.170196
         ]
       ],
-      "keyword_count": 19,
-      "total_unique_terms": 186
+      "keyword_count": 20,
+      "total_unique_terms": 192
     },
     "46": {
       "doc_id": 46,
       "(keyword, score)": [
+        [
+          "cumbersome",
+          9.374169
+        ],
         [
           "antique",
           7.639568
@@ -3131,14 +3207,10 @@
         [
           "purchase",
           6.329647
-        ],
-        [
-          "dislike",
-          6.313898
         ]
       ],
       "keyword_count": 5,
-      "total_unique_terms": 45
+      "total_unique_terms": 46
     },
     "47": {
       "doc_id": 47,
@@ -3166,6 +3238,18 @@
         [
           "typical",
           10.138133
+        ],
+        [
+          "schwa",
+          9.086487
+        ],
+        [
+          "condo",
+          9.086487
+        ],
+        [
+          "obtain",
+          9.086487
         ],
         [
           "thin",
@@ -3210,18 +3294,10 @@
         [
           "citizen",
           8.170196
-        ],
-        [
-          "violet",
-          8.074886
-        ],
-        [
-          "teenager",
-          8.074886
         ]
       ],
-      "keyword_count": 19,
-      "total_unique_terms": 190
+      "keyword_count": 20,
+      "total_unique_terms": 193
     },
     "48": {
       "doc_id": 48,
@@ -3231,7 +3307,15 @@
           11.286721
         ],
         [
+          "dibs",
+          9.374169
+        ],
+        [
           "oftentimes",
+          8.863344
+        ],
+        [
+          "seldom",
           8.863344
         ],
         [
@@ -3241,18 +3325,10 @@
         [
           "atm",
           8.526871
-        ],
-        [
-          "doorman",
-          8.39334
-        ],
-        [
-          "bathrooms",
-          8.170196
         ]
       ],
       "keyword_count": 6,
-      "total_unique_terms": 57
+      "total_unique_terms": 59
     },
     "49": {
       "doc_id": 49,
@@ -3266,8 +3342,16 @@
           12.508175
         ],
         [
+          "piled",
+          9.374169
+        ],
+        [
           "smoque",
           9.307158
+        ],
+        [
+          "ego",
+          9.086487
         ],
         [
           "gawd",
@@ -3304,22 +3388,18 @@
         [
           "ohhhh",
           7.987875
-        ],
-        [
-          "bbq",
-          7.719105
-        ],
-        [
-          "hoppin",
-          7.639568
         ]
       ],
       "keyword_count": 14,
-      "total_unique_terms": 135
+      "total_unique_terms": 137
     },
     "50": {
       "doc_id": 50,
       "(keyword, score)": [
+        [
+          "balloon",
+          19.069014
+        ],
         [
           "globe",
           18.2181
@@ -3401,20 +3481,16 @@
           9.820174
         ],
         [
-          "course",
-          9.341016
+          "pebble",
+          9.374169
         ],
         [
-          "center",
-          9.086843
-        ],
-        [
-          "fill",
-          8.864337
+          "condensed",
+          9.374169
         ]
       ],
       "keyword_count": 23,
-      "total_unique_terms": 226
+      "total_unique_terms": 230
     },
     "51": {
       "doc_id": 51,
@@ -3496,12 +3572,16 @@
           9.478815
         ],
         [
-          "texas",
-          9.138944
+          "crunchier",
+          9.374169
+        ],
+        [
+          "chix",
+          9.374169
         ]
       ],
-      "keyword_count": 20,
-      "total_unique_terms": 196
+      "keyword_count": 21,
+      "total_unique_terms": 201
     },
     "52": {
       "doc_id": 52,
@@ -3551,6 +3631,18 @@
           9.542531
         ],
         [
+          "rigid",
+          9.374169
+        ],
+        [
+          "cohesiveness",
+          9.374169
+        ],
+        [
+          "rapport",
+          9.086487
+        ],
+        [
           "tunnel",
           8.863344
         ],
@@ -3573,22 +3665,10 @@
         [
           "woody",
           8.39334
-        ],
-        [
-          "break",
-          8.343159
-        ],
-        [
-          "alinea",
-          8.275557
-        ],
-        [
-          "ongoing",
-          8.275557
         ]
       ],
       "keyword_count": 20,
-      "total_unique_terms": 193
+      "total_unique_terms": 196
     },
     "53": {
       "doc_id": 53,
@@ -3602,8 +3682,16 @@
           24.86614
         ],
         [
+          "gastropubs",
+          19.069014
+        ],
+        [
           "sweetbread",
           18.050613
+        ],
+        [
+          "padano",
+          15.38476
         ],
         [
           "gruyere",
@@ -3676,14 +3764,10 @@
         [
           "cherry",
           9.439197
-        ],
-        [
-          "flavorful",
-          9.337967
         ]
       ],
-      "keyword_count": 22,
-      "total_unique_terms": 216
+      "keyword_count": 23,
+      "total_unique_terms": 223
     },
     "54": {
       "doc_id": 54,
@@ -3701,16 +3785,16 @@
           9.37717
         ],
         [
-          "pizza",
-          9.05554
+          "surpassed",
+          9.374169
         ],
         [
-          "coal",
-          8.863344
+          "pizza",
+          9.05554
         ]
       ],
       "keyword_count": 5,
-      "total_unique_terms": 44
+      "total_unique_terms": 45
     },
     "55": {
       "doc_id": 55,
@@ -3921,16 +4005,16 @@
           9.214689
         ],
         [
-          "kumamoto",
-          8.863344
+          "cradle",
+          9.086487
         ],
         [
-          "creamier",
+          "kumamoto",
           8.863344
         ]
       ],
       "keyword_count": 13,
-      "total_unique_terms": 129
+      "total_unique_terms": 130
     },
     "59": {
       "doc_id": 59,
@@ -3976,6 +4060,34 @@
           9.608242
         ],
         [
+          "rotund",
+          9.374169
+        ],
+        [
+          "compact",
+          9.374169
+        ],
+        [
+          "chirp",
+          9.374169
+        ],
+        [
+          "embed",
+          9.374169
+        ],
+        [
+          "goggles",
+          9.374169
+        ],
+        [
+          "alternately",
+          9.374169
+        ],
+        [
+          "flea",
+          9.374169
+        ],
+        [
           "seafood",
           9.302155
         ],
@@ -3988,6 +4100,22 @@
           9.160242
         ],
         [
+          "aw",
+          9.086487
+        ],
+        [
+          "beantown",
+          9.086487
+        ],
+        [
+          "deliberately",
+          9.086487
+        ],
+        [
+          "intersection",
+          9.086487
+        ],
+        [
           "nyc",
           8.884002
         ],
@@ -3998,50 +4126,10 @@
         [
           "hue",
           8.863344
-        ],
-        [
-          "ushered",
-          8.863344
-        ],
-        [
-          "advertisement",
-          8.863344
-        ],
-        [
-          "threat",
-          8.863344
-        ],
-        [
-          "legal",
-          8.681022
-        ],
-        [
-          "kelly",
-          8.681022
-        ],
-        [
-          "oyster",
-          8.639302
-        ],
-        [
-          "evoke",
-          8.526871
-        ],
-        [
-          "banquette",
-          8.526871
-        ],
-        [
-          "deliberate",
-          8.526871
-        ],
-        [
-          "grumble",
-          8.526871
         ]
       ],
-      "keyword_count": 26,
-      "total_unique_terms": 255
+      "keyword_count": 27,
+      "total_unique_terms": 266
     },
     "60": {
       "doc_id": 60,
@@ -4049,6 +4137,10 @@
         [
           "alinea",
           19.747915
+        ],
+        [
+          "balloon",
+          15.38476
         ],
         [
           "roe",
@@ -4119,6 +4211,18 @@
           9.414113
         ],
         [
+          "fleet",
+          9.374169
+        ],
+        [
+          "centerpiece",
+          9.374169
+        ],
+        [
+          "beets",
+          9.374169
+        ],
+        [
           "beet",
           9.341016
         ],
@@ -4127,24 +4231,12 @@
           9.102136
         ],
         [
-          "even",
-          9.021925
-        ],
-        [
-          "shiso",
-          8.863344
-        ],
-        [
-          "cleanser",
-          8.863344
-        ],
-        [
-          "hollow",
-          8.863344
+          "intensity",
+          9.086487
         ]
       ],
-      "keyword_count": 24,
-      "total_unique_terms": 239
+      "keyword_count": 25,
+      "total_unique_terms": 244
     },
     "61": {
       "doc_id": 61,
@@ -4190,6 +4282,10 @@
           9.683433
         ],
         [
+          "understate",
+          9.374169
+        ],
+        [
           "mark",
           9.365033
         ],
@@ -4228,14 +4324,10 @@
         [
           "refilled",
           8.526871
-        ],
-        [
-          "read",
-          8.44459
         ]
       ],
       "keyword_count": 21,
-      "total_unique_terms": 202
+      "total_unique_terms": 203
     },
     "62": {
       "doc_id": 62,
@@ -4251,6 +4343,10 @@
         [
           "pistachio",
           15.608646
+        ],
+        [
+          "balloon",
+          15.38476
         ],
         [
           "laundry",
@@ -4325,6 +4421,14 @@
           9.171404
         ],
         [
+          "earl",
+          9.086487
+        ],
+        [
+          "trumpet",
+          9.086487
+        ],
+        [
           "curry",
           8.948953
         ],
@@ -4339,22 +4443,10 @@
         [
           "memorable",
           8.761129
-        ],
-        [
-          "wanted",
-          8.744282
-        ],
-        [
-          "milk",
-          8.702883
-        ],
-        [
-          "napa",
-          8.681022
         ]
       ],
       "keyword_count": 28,
-      "total_unique_terms": 272
+      "total_unique_terms": 275
     },
     "63": {
       "doc_id": 63,
@@ -4372,6 +4464,14 @@
           11.444336
         ],
         [
+          "godfather",
+          9.374169
+        ],
+        [
+          "feels",
+          9.086487
+        ],
+        [
           "woman",
           8.761129
         ],
@@ -4382,18 +4482,10 @@
         [
           "varied",
           8.526871
-        ],
-        [
-          "repetitive",
-          8.39334
-        ],
-        [
-          "tale",
-          8.074886
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 77
+      "total_unique_terms": 79
     },
     "64": {
       "doc_id": 64,
@@ -4429,6 +4521,10 @@
     "65": {
       "doc_id": 65,
       "(keyword, score)": [
+        [
+          "herbal",
+          15.871848
+        ],
         [
           "comprehensive",
           14.011736
@@ -4470,12 +4566,32 @@
           9.611981
         ],
         [
+          "determined",
+          9.374169
+        ],
+        [
           "trip",
           9.19688
         ],
         [
           "30pm",
           9.160242
+        ],
+        [
+          "hottest",
+          9.086487
+        ],
+        [
+          "pillar",
+          9.086487
+        ],
+        [
+          "pickly",
+          9.086487
+        ],
+        [
+          "digestif",
+          9.086487
         ],
         [
           "plan",
@@ -4504,30 +4620,10 @@
         [
           "nephew",
           8.526871
-        ],
-        [
-          "tentative",
-          8.39334
-        ],
-        [
-          "enclose",
-          8.39334
-        ],
-        [
-          "suggested",
-          8.39334
-        ],
-        [
-          "dinner",
-          8.235223
-        ],
-        [
-          "superfluous",
-          8.170196
         ]
       ],
-      "keyword_count": 24,
-      "total_unique_terms": 237
+      "keyword_count": 25,
+      "total_unique_terms": 243
     },
     "66": {
       "doc_id": 66,
@@ -4545,6 +4641,10 @@
           9.823596
         ],
         [
+          "enchant",
+          9.374169
+        ],
+        [
           "roll",
           8.853946
         ],
@@ -4559,14 +4659,10 @@
         [
           "hog",
           6.889263
-        ],
-        [
-          "mirror",
-          6.759209
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 77
+      "total_unique_terms": 78
     },
     "67": {
       "doc_id": 67,
@@ -4612,12 +4708,60 @@
           9.598021
         ],
         [
+          "dominates",
+          9.374169
+        ],
+        [
+          "ref",
+          9.374169
+        ],
+        [
+          "formally",
+          9.374169
+        ],
+        [
+          "russell",
+          9.374169
+        ],
+        [
+          "enlighten",
+          9.374169
+        ],
+        [
+          "gobbling",
+          9.374169
+        ],
+        [
+          "northsider",
+          9.374169
+        ],
+        [
           "texas",
           9.138944
         ],
         [
           "lay",
           9.117911
+        ],
+        [
+          "credible",
+          9.086487
+        ],
+        [
+          "blending",
+          9.086487
+        ],
+        [
+          "insensitive",
+          9.086487
+        ],
+        [
+          "highfalutin",
+          9.086487
+        ],
+        [
+          "hodgepodge",
+          9.086487
         ],
         [
           "southern",
@@ -4630,54 +4774,10 @@
         [
           "fricken",
           8.863344
-        ],
-        [
-          "fanny",
-          8.863344
-        ],
-        [
-          "dominick",
-          8.863344
-        ],
-        [
-          "bottle",
-          8.766985
-        ],
-        [
-          "subtlety",
-          8.681022
-        ],
-        [
-          "peppy",
-          8.681022
-        ],
-        [
-          "brisket",
-          8.529291
-        ],
-        [
-          "indistinguishable",
-          8.526871
-        ],
-        [
-          "elaborate",
-          8.526871
-        ],
-        [
-          "intercontinental",
-          8.526871
-        ],
-        [
-          "zen",
-          8.526871
-        ],
-        [
-          "wasting",
-          8.526871
         ]
       ],
-      "keyword_count": 26,
-      "total_unique_terms": 258
+      "keyword_count": 27,
+      "total_unique_terms": 270
     },
     "68": {
       "doc_id": 68,
@@ -4685,6 +4785,10 @@
         [
           "southern",
           11.091996
+        ],
+        [
+          "chargrilled",
+          9.374169
         ],
         [
           "catfish",
@@ -4713,14 +4817,10 @@
         [
           "flesh",
           7.528343
-        ],
-        [
-          "fence",
-          7.381739
         ]
       ],
       "keyword_count": 9,
-      "total_unique_terms": 84
+      "total_unique_terms": 85
     },
     "69": {
       "doc_id": 69,
@@ -4919,6 +5019,14 @@
           9.341016
         ],
         [
+          "ballsy",
+          9.086487
+        ],
+        [
+          "tribute",
+          9.086487
+        ],
+        [
           "celebrate",
           9.046287
         ],
@@ -4945,14 +5053,10 @@
         [
           "seclude",
           8.39334
-        ],
-        [
-          "butter",
-          8.344096
         ]
       ],
-      "keyword_count": 24,
-      "total_unique_terms": 240
+      "keyword_count": 25,
+      "total_unique_terms": 242
     },
     "73": {
       "doc_id": 73,
@@ -5022,6 +5126,10 @@
           9.152688
         ],
         [
+          "religion",
+          9.086487
+        ],
+        [
           "veal",
           8.996921
         ],
@@ -5040,14 +5148,10 @@
         [
           "pickle",
           8.813971
-        ],
-        [
-          "scared",
-          8.681022
         ]
       ],
       "keyword_count": 22,
-      "total_unique_terms": 214
+      "total_unique_terms": 215
     },
     "74": {
       "doc_id": 74,
@@ -5093,12 +5197,12 @@
           9.214689
         ],
         [
-          "fried",
-          9.008849
+          "sting",
+          9.086487
         ]
       ],
       "keyword_count": 11,
-      "total_unique_terms": 106
+      "total_unique_terms": 107
     },
     "75": {
       "doc_id": 75,
@@ -5110,6 +5214,10 @@
         [
           "grab",
           9.545592
+        ],
+        [
+          "micheladas",
+          9.086487
         ],
         [
           "honky",
@@ -5130,18 +5238,18 @@
         [
           "amazeballs",
           7.58241
-        ],
-        [
-          "margaritas",
-          7.528343
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 72
+      "total_unique_terms": 73
     },
     "76": {
       "doc_id": 76,
       "(keyword, score)": [
+        [
+          "leighann",
+          22.369527
+        ],
         [
           "application",
           22.250342
@@ -5153,6 +5261,14 @@
         [
           "consumption",
           17.508927
+        ],
+        [
+          "beantown",
+          15.38476
+        ],
+        [
+          "unsalted",
+          15.38476
         ],
         [
           "roll",
@@ -5217,22 +5333,18 @@
         [
           "patron",
           11.824873
-        ],
-        [
-          "profile",
-          11.572992
-        ],
-        [
-          "initial",
-          11.324771
         ]
       ],
-      "keyword_count": 21,
-      "total_unique_terms": 210
+      "keyword_count": 22,
+      "total_unique_terms": 219
     },
     "77": {
       "doc_id": 77,
       "(keyword, score)": [
+        [
+          "gastronomy",
+          21.683033
+        ],
         [
           "alinea",
           21.594552
@@ -5290,20 +5402,20 @@
           9.840301
         ],
         [
-          "reconsider",
-          8.863344
+          "fritz",
+          9.374169
         ],
         [
-          "perfume",
-          8.681022
+          "pierre",
+          9.374169
         ],
         [
-          "gullet",
-          8.681022
+          "manipulate",
+          9.374169
         ]
       ],
-      "keyword_count": 17,
-      "total_unique_terms": 165
+      "keyword_count": 18,
+      "total_unique_terms": 174
     },
     "78": {
       "doc_id": 78,
@@ -5329,6 +5441,14 @@
           10.444545
         ],
         [
+          "revert",
+          9.374169
+        ],
+        [
+          "btwn",
+          9.086487
+        ],
+        [
           "fiction",
           8.863344
         ],
@@ -5347,18 +5467,10 @@
         [
           "utensil",
           8.275557
-        ],
-        [
-          "personal",
-          8.265597
-        ],
-        [
-          "citizen",
-          8.170196
         ]
       ],
       "keyword_count": 12,
-      "total_unique_terms": 115
+      "total_unique_terms": 117
     },
     "79": {
       "doc_id": 79,
@@ -5444,40 +5556,48 @@
           9.477534
         ],
         [
+          "coldest",
+          9.374169
+        ],
+        [
+          "ord",
+          9.374169
+        ],
+        [
+          "cointreau",
+          9.374169
+        ],
+        [
+          "herbal",
+          9.374169
+        ],
+        [
+          "me",
+          9.374169
+        ],
+        [
+          "toddy",
+          9.374169
+        ],
+        [
+          "julienne",
+          9.374169
+        ],
+        [
+          "dehydrate",
+          9.374169
+        ],
+        [
           "cornbread",
           9.248218
         ],
         [
-          "soft",
-          8.774744
-        ],
-        [
-          "pig",
-          8.769616
-        ],
-        [
-          "harvest",
-          8.681022
-        ],
-        [
-          "marker",
-          8.681022
-        ],
-        [
-          "fume",
-          8.681022
-        ],
-        [
-          "rapini",
-          8.681022
-        ],
-        [
-          "command",
-          8.526871
+          "amaretto",
+          9.086487
         ]
       ],
-      "keyword_count": 28,
-      "total_unique_terms": 277
+      "keyword_count": 30,
+      "total_unique_terms": 291
     },
     "80": {
       "doc_id": 80,
@@ -5511,12 +5631,20 @@
           9.71288
         ],
         [
+          "scrutiny",
+          9.374169
+        ],
+        [
           "feature",
           9.317335
         ],
         [
           "seafood",
           9.302155
+        ],
+        [
+          "thomas",
+          9.086487
         ],
         [
           "terry",
@@ -5529,18 +5657,10 @@
         [
           "harvest",
           8.681022
-        ],
-        [
-          "purveyor",
-          8.526871
-        ],
-        [
-          "international",
-          8.526871
         ]
       ],
       "keyword_count": 14,
-      "total_unique_terms": 134
+      "total_unique_terms": 136
     },
     "81": {
       "doc_id": 81,
@@ -5610,6 +5730,18 @@
           9.548813
         ],
         [
+          "chaser",
+          9.374169
+        ],
+        [
+          "speckle",
+          9.374169
+        ],
+        [
+          "glazed",
+          9.086487
+        ],
+        [
           "poach",
           9.016495
         ],
@@ -5640,22 +5772,10 @@
         [
           "hollow",
           8.863344
-        ],
-        [
-          "prosciutto",
-          8.803996
-        ],
-        [
-          "charming",
-          8.681022
-        ],
-        [
-          "thicken",
-          8.681022
         ]
       ],
       "keyword_count": 27,
-      "total_unique_terms": 261
+      "total_unique_terms": 264
     },
     "82": {
       "doc_id": 82,
@@ -5736,8 +5856,24 @@
           9.637349
         ],
         [
+          "exclusivity",
+          9.374169
+        ],
+        [
+          "stunning",
+          9.374169
+        ],
+        [
           "fail",
           9.14956
+        ],
+        [
+          "oddity",
+          9.086487
+        ],
+        [
+          "clumsy",
+          9.086487
         ],
         [
           "star",
@@ -5758,26 +5894,22 @@
         [
           "attention",
           8.569247
-        ],
-        [
-          "disregard",
-          8.526871
-        ],
-        [
-          "dazzle",
-          8.526871
-        ],
-        [
-          "placement",
-          8.526871
         ]
       ],
-      "keyword_count": 20,
-      "total_unique_terms": 199
+      "keyword_count": 21,
+      "total_unique_terms": 203
     },
     "84": {
       "doc_id": 84,
       "(keyword, score)": [
+        [
+          "cubicle",
+          19.672747
+        ],
+        [
+          "prayer",
+          15.38476
+        ],
         [
           "divvy",
           15.006945
@@ -5811,20 +5943,12 @@
           9.757992
         ],
         [
-          "sandwich",
-          9.182866
-        ],
-        [
-          "optimal",
-          8.681022
-        ],
-        [
-          "thoughtfully",
-          8.526871
+          "goats",
+          9.374169
         ]
       ],
       "keyword_count": 11,
-      "total_unique_terms": 103
+      "total_unique_terms": 110
     },
     "85": {
       "doc_id": 85,
@@ -5836,6 +5960,14 @@
         [
           "medley",
           15.491408
+        ],
+        [
+          "contraption",
+          15.38476
+        ],
+        [
+          "jello",
+          15.38476
         ],
         [
           "encapsulate",
@@ -5926,24 +6058,24 @@
           9.439197
         ],
         [
-          "mushroom",
-          9.351525
+          "enlighten",
+          9.374169
         ],
         [
-          "broth",
-          9.282424
-        ],
-        [
-          "black",
-          9.247899
+          "carpano",
+          9.374169
         ]
       ],
-      "keyword_count": 27,
-      "total_unique_terms": 267
+      "keyword_count": 28,
+      "total_unique_terms": 280
     },
     "86": {
       "doc_id": 86,
       "(keyword, score)": [
+        [
+          "jiffy",
+          9.374169
+        ],
         [
           "smoque",
           9.307158
@@ -5951,6 +6083,14 @@
         [
           "cornbread",
           9.248218
+        ],
+        [
+          "caller",
+          9.086487
+        ],
+        [
+          "_____",
+          9.086487
         ],
         [
           "cobbler",
@@ -5963,22 +6103,10 @@
         [
           "split",
           8.571195
-        ],
-        [
-          "grandparent",
-          8.39334
-        ],
-        [
-          "buy",
-          8.22194
-        ],
-        [
-          "girlfriend",
-          8.132018
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 71
+      "total_unique_terms": 74
     },
     "87": {
       "doc_id": 87,
@@ -5986,6 +6114,10 @@
         [
           "dude",
           12.399511
+        ],
+        [
+          "puke",
+          9.086487
         ],
         [
           "obama",
@@ -6002,14 +6134,10 @@
         [
           "ignore",
           6.412339
-        ],
-        [
-          "stuck",
-          6.313898
         ]
       ],
       "keyword_count": 6,
-      "total_unique_terms": 51
+      "total_unique_terms": 52
     },
     "88": {
       "doc_id": 88,
@@ -6136,6 +6264,10 @@
       "doc_id": 91,
       "(keyword, score)": [
         [
+          "disassemble",
+          9.086487
+        ],
+        [
           "assemble",
           8.39334
         ],
@@ -6162,14 +6294,10 @@
         [
           "model",
           7.294728
-        ],
-        [
-          "setting",
-          7.294728
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 79
+      "total_unique_terms": 80
     },
     "92": {
       "doc_id": 92,
@@ -6195,6 +6323,14 @@
           9.14956
         ],
         [
+          "nauseous",
+          9.086487
+        ],
+        [
+          "intelligence",
+          9.086487
+        ],
+        [
           "fetch",
           8.863344
         ],
@@ -6213,14 +6349,10 @@
         [
           "vent",
           7.700193
-        ],
-        [
-          "hood",
-          7.294728
         ]
       ],
-      "keyword_count": 11,
-      "total_unique_terms": 110
+      "keyword_count": 12,
+      "total_unique_terms": 112
     },
     "93": {
       "doc_id": 93,
@@ -6285,6 +6417,10 @@
           20.25116
         ],
         [
+          "oink",
+          19.069014
+        ],
+        [
           "wee",
           19.035139
         ],
@@ -6295,6 +6431,14 @@
         [
           "beet",
           11.577949
+        ],
+        [
+          "stable",
+          9.086487
+        ],
+        [
+          "confines",
+          9.086487
         ],
         [
           "abnormally",
@@ -6339,18 +6483,10 @@
         [
           "piggy",
           8.074886
-        ],
-        [
-          "insight",
-          8.074886
-        ],
-        [
-          "ramp",
-          7.987875
         ]
       ],
-      "keyword_count": 17,
-      "total_unique_terms": 169
+      "keyword_count": 18,
+      "total_unique_terms": 172
     },
     "95": {
       "doc_id": 95,
@@ -6376,6 +6512,14 @@
           10.132039
         ],
         [
+          "champiñones",
+          9.374169
+        ],
+        [
+          "boob",
+          9.086487
+        ],
+        [
           "tapa",
           8.903457
         ],
@@ -6398,18 +6542,10 @@
         [
           "ohh",
           8.526871
-        ],
-        [
-          "holla",
-          8.39334
-        ],
-        [
-          "fred",
-          8.39334
         ]
       ],
       "keyword_count": 13,
-      "total_unique_terms": 121
+      "total_unique_terms": 123
     },
     "96": {
       "doc_id": 96,
@@ -6552,6 +6688,26 @@
           14.702656
         ],
         [
+          "tl",
+          9.086487
+        ],
+        [
+          "obtain",
+          9.086487
+        ],
+        [
+          "toll",
+          9.086487
+        ],
+        [
+          "cradle",
+          9.086487
+        ],
+        [
+          "savored",
+          9.086487
+        ],
+        [
           "whaaat",
           8.863344
         ],
@@ -6570,30 +6726,10 @@
         [
           "cease",
           8.39334
-        ],
-        [
-          "front",
-          8.331473
-        ],
-        [
-          "religious",
-          8.275557
-        ],
-        [
-          "glass",
-          8.049277
-        ],
-        [
-          "horrify",
-          7.987875
-        ],
-        [
-          "dr",
-          7.764731
         ]
       ],
       "keyword_count": 12,
-      "total_unique_terms": 115
+      "total_unique_terms": 120
     },
     "100": {
       "doc_id": 100,
@@ -6615,24 +6751,24 @@
           11.529011
         ],
         [
+          "combat",
+          9.086487
+        ],
+        [
+          "wearing",
+          9.086487
+        ],
+        [
           "doorstep",
           8.863344
         ],
         [
           "gullet",
           8.681022
-        ],
-        [
-          "fit",
-          8.546722
-        ],
-        [
-          "deprive",
-          8.275557
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 72
+      "total_unique_terms": 74
     },
     "101": {
       "doc_id": 101,
@@ -6644,6 +6780,10 @@
         [
           "smokey",
           9.477534
+        ],
+        [
+          "jeep",
+          9.374169
         ],
         [
           "coleslaw",
@@ -6680,14 +6820,10 @@
         [
           "chalkboard",
           7.294728
-        ],
-        [
-          "pull",
-          7.254319
         ]
       ],
       "keyword_count": 12,
-      "total_unique_terms": 119
+      "total_unique_terms": 120
     },
     "102": {
       "doc_id": 102,
@@ -6769,16 +6905,20 @@
           9.472516
         ],
         [
-          "chef",
-          9.127798
+          "dehydrate",
+          9.374169
         ],
         [
-          "dish",
-          8.983356
+          "wolfgang",
+          9.374169
+        ],
+        [
+          "chef",
+          9.127798
         ]
       ],
-      "keyword_count": 21,
-      "total_unique_terms": 210
+      "keyword_count": 22,
+      "total_unique_terms": 216
     },
     "103": {
       "doc_id": 103,
@@ -6872,20 +7012,24 @@
           9.503583
         ],
         [
-          "complement",
-          9.352982
+          "unmarked",
+          9.374169
         ],
         [
-          "broth",
-          9.282424
+          "dcor",
+          9.374169
         ],
         [
-          "burn",
-          9.170992
+          "chaser",
+          9.374169
+        ],
+        [
+          "scattered",
+          9.374169
         ]
       ],
-      "keyword_count": 25,
-      "total_unique_terms": 244
+      "keyword_count": 26,
+      "total_unique_terms": 253
     },
     "104": {
       "doc_id": 104,
@@ -6903,24 +7047,28 @@
           9.543423
         ],
         [
+          "semifreddo",
+          9.086487
+        ],
+        [
+          "contraption",
+          9.086487
+        ],
+        [
+          "applewood",
+          9.086487
+        ],
+        [
           "script",
           8.863344
         ],
         [
           "unused",
           8.681022
-        ],
-        [
-          "wire",
-          8.39334
-        ],
-        [
-          "butterscotch",
-          8.275557
         ]
       ],
-      "keyword_count": 7,
-      "total_unique_terms": 69
+      "keyword_count": 8,
+      "total_unique_terms": 72
     },
     "105": {
       "doc_id": 105,
@@ -6940,6 +7088,10 @@
         [
           "cornbread",
           9.248218
+        ],
+        [
+          "diligence",
+          9.086487
         ],
         [
           "ribs",
@@ -6964,18 +7116,18 @@
         [
           "hoppin",
           7.639568
-        ],
-        [
-          "counter",
-          7.574878
         ]
       ],
       "keyword_count": 11,
-      "total_unique_terms": 105
+      "total_unique_terms": 106
     },
     "106": {
       "doc_id": 106,
       "(keyword, score)": [
+        [
+          "growler",
+          31.852445
+        ],
         [
           "revolution",
           18.2181
@@ -7013,16 +7165,12 @@
           9.821808
         ],
         [
-          "beer",
-          8.873027
-        ],
-        [
-          "certify",
-          8.863344
+          "crotch",
+          9.374169
         ]
       ],
       "keyword_count": 11,
-      "total_unique_terms": 106
+      "total_unique_terms": 110
     },
     "107": {
       "doc_id": 107,
@@ -7162,8 +7310,24 @@
           9.905888
         ],
         [
+          "netflix",
+          9.374169
+        ],
+        [
           "foot",
           9.170992
+        ],
+        [
+          "stairway",
+          9.086487
+        ],
+        [
+          "fur",
+          9.086487
+        ],
+        [
+          "microbrews",
+          9.086487
         ],
         [
           "token",
@@ -7180,26 +7344,10 @@
         [
           "bottle",
           8.766985
-        ],
-        [
-          "champ",
-          8.681022
-        ],
-        [
-          "whew",
-          8.681022
-        ],
-        [
-          "hang",
-          8.546722
-        ],
-        [
-          "overnight",
-          8.526871
         ]
       ],
       "keyword_count": 26,
-      "total_unique_terms": 255
+      "total_unique_terms": 259
     },
     "110": {
       "doc_id": 110,
@@ -7217,6 +7365,10 @@
           9.307158
         ],
         [
+          "religion",
+          9.086487
+        ],
+        [
           "hint",
           8.89313
         ],
@@ -7231,18 +7383,22 @@
         [
           "smoke",
           8.428052
-        ],
-        [
-          "accentuate",
-          8.074886
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 77
+      "total_unique_terms": 78
     },
     "111": {
       "doc_id": 111,
       "(keyword, score)": [
+        [
+          "spouse",
+          22.369527
+        ],
+        [
+          "backwaiter",
+          19.069014
+        ],
         [
           "blanc",
           17.726013
@@ -7308,6 +7464,14 @@
           9.503583
         ],
         [
+          "sequentially",
+          9.374169
+        ],
+        [
+          "blaze",
+          9.374169
+        ],
+        [
           "belly",
           9.287219
         ],
@@ -7316,28 +7480,12 @@
           9.261294
         ],
         [
-          "veal",
-          8.996921
-        ],
-        [
-          "tell",
-          8.928954
-        ],
-        [
-          "doggy",
-          8.863344
-        ],
-        [
-          "brat",
-          8.681022
-        ],
-        [
-          "drill",
-          8.681022
+          "vestibule",
+          9.086487
         ]
       ],
       "keyword_count": 23,
-      "total_unique_terms": 221
+      "total_unique_terms": 228
     },
     "112": {
       "doc_id": 112,
@@ -7391,12 +7539,40 @@
           9.690782
         ],
         [
+          "artisanal",
+          9.374169
+        ],
+        [
+          "zabuton",
+          9.374169
+        ],
+        [
+          "pave",
+          9.374169
+        ],
+        [
           "gelato",
           9.248218
         ],
         [
           "pudding",
           9.086843
+        ],
+        [
+          "25pm",
+          9.086487
+        ],
+        [
+          "trumpet",
+          9.086487
+        ],
+        [
+          "slagel",
+          9.086487
+        ],
+        [
+          "luxuriously",
+          9.086487
         ],
         [
           "caramel",
@@ -7429,34 +7605,10 @@
         [
           "straight",
           8.654504
-        ],
-        [
-          "salt",
-          8.650261
-        ],
-        [
-          "entire",
-          8.650261
-        ],
-        [
-          "fizz",
-          8.526871
-        ],
-        [
-          "cleaner",
-          8.39334
-        ],
-        [
-          "edamame",
-          8.39334
-        ],
-        [
-          "precisely",
-          8.39334
         ]
       ],
-      "keyword_count": 28,
-      "total_unique_terms": 275
+      "keyword_count": 29,
+      "total_unique_terms": 282
     },
     "113": {
       "doc_id": 113,
@@ -7565,36 +7717,36 @@
           9.401709
         ],
         [
-          "form",
-          9.036298
+          "rotund",
+          9.374169
         ],
         [
-          "worry",
-          8.93014
+          "adieu",
+          9.374169
         ],
         [
-          "drizzled",
-          8.863344
+          "harp",
+          9.086487
         ],
         [
-          "engulf",
-          8.863344
+          "richie",
+          9.086487
         ],
         [
-          "bid",
-          8.863344
+          "sickly",
+          9.086487
         ],
         [
-          "squint",
-          8.681022
+          "forbidden",
+          9.086487
         ],
         [
-          "cannolis",
-          8.526871
+          "dreams",
+          9.086487
         ]
       ],
       "keyword_count": 22,
-      "total_unique_terms": 212
+      "total_unique_terms": 220
     },
     "115": {
       "doc_id": 115,
@@ -7612,6 +7764,10 @@
           12.030633
         ],
         [
+          "scampi",
+          9.374169
+        ],
+        [
           "clam",
           8.592077
         ],
@@ -7626,14 +7782,10 @@
         [
           "antipasti",
           7.140577
-        ],
-        [
-          "boyfriend",
-          7.114254
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 75
+      "total_unique_terms": 76
     },
     "116": {
       "doc_id": 116,
@@ -7651,6 +7803,22 @@
           9.503583
         ],
         [
+          "justification",
+          9.086487
+        ],
+        [
+          "slagel",
+          9.086487
+        ],
+        [
+          "swan",
+          9.086487
+        ],
+        [
+          "dud",
+          8.863344
+        ],
+        [
           "spaetzle",
           8.863344
         ],
@@ -7661,22 +7829,10 @@
         [
           "cornichons",
           8.681022
-        ],
-        [
-          "rillettes",
-          8.39334
-        ],
-        [
-          "hen",
-          8.170196
-        ],
-        [
-          "mustard",
-          8.05777
         ]
       ],
-      "keyword_count": 9,
-      "total_unique_terms": 89
+      "keyword_count": 10,
+      "total_unique_terms": 93
     },
     "117": {
       "doc_id": 117,
@@ -7698,20 +7854,20 @@
           11.041923
         ],
         [
+          "sauceless",
+          9.086487
+        ],
+        [
           "prosciutto",
           8.803996
         ],
         [
           "fireplace",
           7.833724
-        ],
-        [
-          "half",
-          7.057428
         ]
       ],
       "keyword_count": 7,
-      "total_unique_terms": 64
+      "total_unique_terms": 65
     },
     "118": {
       "doc_id": 118,
@@ -7745,8 +7901,24 @@
           9.585243
         ],
         [
+          "blurt",
+          9.374169
+        ],
+        [
+          "distend",
+          9.374169
+        ],
+        [
           "biscuit",
           9.236967
+        ],
+        [
+          "slagel",
+          9.086487
+        ],
+        [
+          "caramalized",
+          9.086487
         ],
         [
           "husband",
@@ -7759,26 +7931,10 @@
         [
           "intolerance",
           8.526871
-        ],
-        [
-          "pork",
-          8.334943
-        ],
-        [
-          "speak",
-          8.291058
-        ],
-        [
-          "gravy",
-          8.209671
-        ],
-        [
-          "afterall",
-          8.170196
         ]
       ],
       "keyword_count": 15,
-      "total_unique_terms": 143
+      "total_unique_terms": 147
     },
     "119": {
       "doc_id": 119,
@@ -7798,6 +7954,14 @@
         [
           "barbecue",
           9.852121
+        ],
+        [
+          "atom",
+          9.374169
+        ],
+        [
+          "forbidden",
+          9.086487
         ],
         [
           "ecstasy",
@@ -7830,18 +7994,10 @@
         [
           "barely",
           8.356439
-        ],
-        [
-          "establishment",
-          8.019099
-        ],
-        [
-          "cloy",
-          7.987875
         ]
       ],
       "keyword_count": 14,
-      "total_unique_terms": 134
+      "total_unique_terms": 136
     },
     "120": {
       "doc_id": 120,
@@ -7861,6 +8017,10 @@
         [
           "offering",
           9.097136
+        ],
+        [
+          "honorable",
+          9.086487
         ],
         [
           "dabble",
@@ -7897,14 +8057,10 @@
         [
           "nary",
           8.275557
-        ],
-        [
-          "confusing",
-          8.275557
         ]
       ],
       "keyword_count": 14,
-      "total_unique_terms": 132
+      "total_unique_terms": 133
     },
     "121": {
       "doc_id": 121,
@@ -7912,6 +8068,14 @@
         [
           "alinea",
           21.594552
+        ],
+        [
+          "innovation",
+          15.38476
+        ],
+        [
+          "gastronomy",
+          15.38476
         ],
         [
           "monkfish",
@@ -7994,16 +8158,16 @@
           9.439197
         ],
         [
-          "course",
-          9.341016
+          "orchestrate",
+          9.374169
         ],
         [
-          "answer",
-          9.305618
+          "erotic",
+          9.374169
         ]
       ],
-      "keyword_count": 23,
-      "total_unique_terms": 230
+      "keyword_count": 25,
+      "total_unique_terms": 241
     },
     "122": {
       "doc_id": 122,
@@ -8011,6 +8175,14 @@
         [
           "reso",
           13.671971
+        ],
+        [
+          "priceless",
+          9.374169
+        ],
+        [
+          "migrate",
+          9.086487
         ],
         [
           "barn",
@@ -8031,18 +8203,10 @@
         [
           "host",
           7.818462
-        ],
-        [
-          "suckle",
-          7.428259
-        ],
-        [
-          "humor",
-          7.337287
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 78
+      "total_unique_terms": 80
     },
     "123": {
       "doc_id": 123,
@@ -8083,6 +8247,14 @@
           9.287219
         ],
         [
+          "slagel",
+          9.086487
+        ],
+        [
+          "tl",
+          9.086487
+        ],
+        [
           "astonish",
           8.170196
         ],
@@ -8101,18 +8273,10 @@
         [
           "indoor",
           7.038794
-        ],
-        [
-          "decided",
-          6.917433
-        ],
-        [
-          "sweetbread",
-          6.917433
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 73
+      "total_unique_terms": 75
     },
     "125": {
       "doc_id": 125,
@@ -8174,6 +8338,18 @@
           9.426608
         ],
         [
+          "1030pm",
+          9.374169
+        ],
+        [
+          "5final",
+          9.374169
+        ],
+        [
+          "venetian",
+          9.086487
+        ],
+        [
           "style",
           8.859781
         ],
@@ -8184,26 +8360,18 @@
         [
           "oft",
           8.681022
-        ],
-        [
-          "objective",
-          8.526871
-        ],
-        [
-          "5i",
-          8.526871
-        ],
-        [
-          "complain",
-          8.329983
         ]
       ],
       "keyword_count": 20,
-      "total_unique_terms": 197
+      "total_unique_terms": 200
     },
     "126": {
       "doc_id": 126,
       "(keyword, score)": [
+        [
+          "gel",
+          15.38476
+        ],
         [
           "froth",
           15.006945
@@ -8253,6 +8421,14 @@
           9.901201
         ],
         [
+          "accouterment",
+          9.374169
+        ],
+        [
+          "pave",
+          9.374169
+        ],
+        [
           "belly",
           9.287219
         ],
@@ -8261,24 +8437,16 @@
           9.1927
         ],
         [
-          "caramel",
-          9.036298
+          "violette",
+          9.086487
         ],
         [
-          "snack",
-          8.646573
-        ],
-        [
-          "hem",
-          8.526871
-        ],
-        [
-          "fascinate",
-          8.526871
+          "slagel",
+          9.086487
         ]
       ],
-      "keyword_count": 18,
-      "total_unique_terms": 175
+      "keyword_count": 19,
+      "total_unique_terms": 182
     },
     "127": {
       "doc_id": 127,
@@ -8306,6 +8474,30 @@
         [
           "slowly",
           10.377259
+        ],
+        [
+          "stoop",
+          9.374169
+        ],
+        [
+          "grouchy",
+          9.374169
+        ],
+        [
+          "anyday",
+          9.374169
+        ],
+        [
+          "dwell",
+          9.086487
+        ],
+        [
+          "inspection",
+          9.086487
+        ],
+        [
+          "elegantly",
+          9.086487
         ],
         [
           "frighten",
@@ -8358,30 +8550,10 @@
         [
           "creep",
           8.074886
-        ],
-        [
-          "disease",
-          8.074886
-        ],
-        [
-          "consumer",
-          8.074886
-        ],
-        [
-          "rectangular",
-          7.987875
-        ],
-        [
-          "upcoming",
-          7.987875
-        ],
-        [
-          "sumptuous",
-          7.987875
         ]
       ],
-      "keyword_count": 24,
-      "total_unique_terms": 237
+      "keyword_count": 25,
+      "total_unique_terms": 243
     },
     "128": {
       "doc_id": 128,
@@ -8389,6 +8561,10 @@
         [
           "popcorn",
           17.726013
+        ],
+        [
+          "toddy",
+          15.871848
         ],
         [
           "shortbread",
@@ -8455,8 +8631,8 @@
           9.905888
         ]
       ],
-      "keyword_count": 17,
-      "total_unique_terms": 168
+      "keyword_count": 18,
+      "total_unique_terms": 171
     },
     "129": {
       "doc_id": 129,
@@ -8557,20 +8733,24 @@
           9.570514
         ],
         [
+          "psychotic",
+          9.374169
+        ],
+        [
+          "hoped",
+          9.374169
+        ],
+        [
+          "traumatize",
+          9.374169
+        ],
+        [
           "course",
           9.341016
-        ],
-        [
-          "gross",
-          9.14956
-        ],
-        [
-          "waste",
-          9.066444
         ]
       ],
-      "keyword_count": 19,
-      "total_unique_terms": 190
+      "keyword_count": 20,
+      "total_unique_terms": 198
     },
     "131": {
       "doc_id": 131,
@@ -8698,6 +8878,18 @@
           9.823596
         ],
         [
+          "poydras",
+          9.374169
+        ],
+        [
+          "andoullie",
+          9.374169
+        ],
+        [
+          "tlc",
+          9.086487
+        ],
+        [
           "travel",
           8.958438
         ],
@@ -8716,22 +8908,10 @@
         [
           "jambalaya",
           8.253008
-        ],
-        [
-          "gumbo",
-          8.19749
-        ],
-        [
-          "combo",
-          8.074617
-        ],
-        [
-          "nola",
-          8.019099
         ]
       ],
       "keyword_count": 13,
-      "total_unique_terms": 121
+      "total_unique_terms": 124
     },
     "134": {
       "doc_id": 134,
@@ -8755,6 +8935,10 @@
         [
           "butter",
           9.487922
+        ],
+        [
+          "seep",
+          9.086487
         ],
         [
           "nb",
@@ -8783,21 +8967,25 @@
         [
           "maximum",
           7.477049
-        ],
-        [
-          "overwhelmingly",
-          7.214685
         ]
       ],
       "keyword_count": 13,
-      "total_unique_terms": 121
+      "total_unique_terms": 122
     },
     "135": {
       "doc_id": 135,
       "(keyword, score)": [
         [
+          "cylinder",
+          15.871848
+        ],
+        [
           "yuzu",
           15.799072
+        ],
+        [
+          "gel",
+          15.38476
         ],
         [
           "licorice",
@@ -8848,40 +9036,36 @@
           9.64765
         ],
         [
-          "truffle",
-          9.102136
+          "prioritize",
+          9.374169
         ],
         [
-          "coal",
-          8.863344
+          "3",
+          9.374169
         ],
         [
-          "present",
-          8.752685
+          "propel",
+          9.374169
         ],
         [
-          "hay",
-          8.681022
+          "interlude",
+          9.374169
         ],
         [
-          "bride",
-          8.681022
+          "explosive",
+          9.374169
         ],
         [
-          "chocolate",
-          8.629603
+          "60",
+          9.374169
         ],
         [
-          "ball",
-          8.607469
-        ],
-        [
-          "pin",
-          8.526871
+          "passionfruit",
+          9.374169
         ]
       ],
-      "keyword_count": 21,
-      "total_unique_terms": 204
+      "keyword_count": 22,
+      "total_unique_terms": 214
     },
     "136": {
       "doc_id": 136,
@@ -8998,8 +9182,32 @@
           9.490508
         ],
         [
+          "ranger",
+          9.374169
+        ],
+        [
           "course",
           9.341016
+        ],
+        [
+          "visted",
+          9.086487
+        ],
+        [
+          "expertise",
+          9.086487
+        ],
+        [
+          "notoriety",
+          9.086487
+        ],
+        [
+          "thomas",
+          9.086487
+        ],
+        [
+          "keller",
+          9.086487
         ],
         [
           "cleanser",
@@ -9020,30 +9228,10 @@
         [
           "glove",
           8.681022
-        ],
-        [
-          "intricate",
-          8.681022
-        ],
-        [
-          "captain",
-          8.681022
-        ],
-        [
-          "presentation",
-          8.584433
-        ],
-        [
-          "fascinate",
-          8.526871
-        ],
-        [
-          "pin",
-          8.526871
         ]
       ],
-      "keyword_count": 21,
-      "total_unique_terms": 210
+      "keyword_count": 22,
+      "total_unique_terms": 216
     },
     "138": {
       "doc_id": 138,
@@ -9057,6 +9245,14 @@
           10.742205
         ],
         [
+          "bong",
+          9.086487
+        ],
+        [
+          "nourishment",
+          9.086487
+        ],
+        [
           "muddy",
           8.526871
         ],
@@ -9067,18 +9263,10 @@
         [
           "blow",
           8.019099
-        ],
-        [
-          "acme",
-          7.381739
-        ],
-        [
-          "last",
-          7.253906
         ]
       ],
       "keyword_count": 7,
-      "total_unique_terms": 63
+      "total_unique_terms": 65
     },
     "139": {
       "doc_id": 139,
@@ -9086,6 +9274,10 @@
         [
           "alinea",
           23.103365
+        ],
+        [
+          "perry",
+          15.38476
         ],
         [
           "anniversary",
@@ -9116,6 +9308,18 @@
           9.439197
         ],
         [
+          "moto",
+          9.374169
+        ],
+        [
+          "enterprise",
+          9.374169
+        ],
+        [
+          "opens",
+          9.374169
+        ],
+        [
           "morning",
           9.302155
         ],
@@ -9124,36 +9328,20 @@
           9.214689
         ],
         [
-          "freshen",
-          8.863344
+          "cancellation",
+          9.086487
         ],
         [
-          "announcement",
-          8.863344
+          "sturgeon",
+          9.086487
         ],
         [
-          "hrs",
-          8.863344
-        ],
-        [
-          "faithful",
-          8.681022
-        ],
-        [
-          "shad",
-          8.681022
-        ],
-        [
-          "burt",
-          8.526871
-        ],
-        [
-          "commence",
-          8.526871
+          "earl",
+          9.086487
         ]
       ],
       "keyword_count": 17,
-      "total_unique_terms": 161
+      "total_unique_terms": 168
     },
     "140": {
       "doc_id": 140,
@@ -9187,12 +9375,20 @@
           9.766289
         ],
         [
+          "moto",
+          9.374169
+        ],
+        [
           "coat",
           9.214689
         ],
         [
           "wear",
           9.214689
+        ],
+        [
+          "vineyard",
+          9.086487
         ],
         [
           "design",
@@ -9233,18 +9429,10 @@
         [
           "indicate",
           8.275557
-        ],
-        [
-          "electric",
-          8.275557
-        ],
-        [
-          "parsnip",
-          8.275557
         ]
       ],
       "keyword_count": 21,
-      "total_unique_terms": 202
+      "total_unique_terms": 204
     },
     "141": {
       "doc_id": 141,
@@ -9291,6 +9479,10 @@
         [
           "alinea",
           21.594552
+        ],
+        [
+          "earl",
+          15.38476
         ],
         [
           "wonka",
@@ -9361,12 +9553,28 @@
           9.500515
         ],
         [
+          "glamorous",
+          9.374169
+        ],
+        [
           "brought",
           9.352982
         ],
         [
           "belly",
           9.287219
+        ],
+        [
+          "dart",
+          9.086487
+        ],
+        [
+          "whimsy",
+          9.086487
+        ],
+        [
+          "gastronomy",
+          9.086487
         ],
         [
           "sugar",
@@ -9387,26 +9595,10 @@
         [
           "kool",
           8.863344
-        ],
-        [
-          "cake",
-          8.68721
-        ],
-        [
-          "wonderland",
-          8.681022
-        ],
-        [
-          "whimsical",
-          8.681022
-        ],
-        [
-          "minimalistic",
-          8.681022
         ]
       ],
-      "keyword_count": 29,
-      "total_unique_terms": 288
+      "keyword_count": 30,
+      "total_unique_terms": 293
     },
     "143": {
       "doc_id": 143,
@@ -9440,8 +9632,24 @@
           9.570514
         ],
         [
+          "laser",
+          9.374169
+        ],
+        [
+          "moto",
+          9.374169
+        ],
+        [
           "part",
           9.294898
+        ],
+        [
+          "plot",
+          9.086487
+        ],
+        [
+          "equipment",
+          9.086487
         ],
         [
           "generally",
@@ -9478,26 +9686,18 @@
         [
           "filter",
           8.275557
-        ],
-        [
-          "intent",
-          8.275557
-        ],
-        [
-          "london",
-          8.170196
-        ],
-        [
-          "taxi",
-          8.170196
         ]
       ],
-      "keyword_count": 20,
-      "total_unique_terms": 197
+      "keyword_count": 21,
+      "total_unique_terms": 201
     },
     "144": {
       "doc_id": 144,
       "(keyword, score)": [
+        [
+          "guajillo",
+          15.38476
+        ],
         [
           "taco",
           14.603067
@@ -9567,6 +9767,14 @@
           9.439197
         ],
         [
+          "lacquer",
+          9.374169
+        ],
+        [
+          "unsafe",
+          9.374169
+        ],
+        [
           "chip",
           9.312173
         ],
@@ -9597,22 +9805,10 @@
         [
           "attendance",
           8.863344
-        ],
-        [
-          "envelope",
-          8.681022
-        ],
-        [
-          "fundido",
-          8.526871
-        ],
-        [
-          "monday",
-          8.431399
         ]
       ],
       "keyword_count": 28,
-      "total_unique_terms": 277
+      "total_unique_terms": 280
     },
     "145": {
       "doc_id": 145,
@@ -9620,6 +9816,18 @@
         [
           "publican",
           12.28193
+        ],
+        [
+          "confetti",
+          9.374169
+        ],
+        [
+          "rue",
+          9.374169
+        ],
+        [
+          "binding",
+          9.374169
         ],
         [
           "smoque",
@@ -9652,22 +9860,10 @@
         [
           "drier",
           7.987875
-        ],
-        [
-          "st",
-          7.862698
-        ],
-        [
-          "truck",
-          7.833724
-        ],
-        [
-          "october",
-          7.477049
         ]
       ],
       "keyword_count": 12,
-      "total_unique_terms": 117
+      "total_unique_terms": 120
     },
     "146": {
       "doc_id": 146,
@@ -9725,6 +9921,22 @@
           10.229391
         ],
         [
+          "goin",
+          9.374169
+        ],
+        [
+          "devise",
+          9.374169
+        ],
+        [
+          "dumpster",
+          9.086487
+        ],
+        [
+          "dawg",
+          9.086487
+        ],
+        [
           "plan",
           9.079546
         ],
@@ -9737,28 +9949,12 @@
           8.863344
         ],
         [
-          "subsequently",
+          "whatevs",
           8.863344
-        ],
-        [
-          "diggity",
-          8.681022
-        ],
-        [
-          "vault",
-          8.681022
-        ],
-        [
-          "hazy",
-          8.681022
-        ],
-        [
-          "font",
-          8.681022
         ]
       ],
       "keyword_count": 21,
-      "total_unique_terms": 204
+      "total_unique_terms": 209
     },
     "147": {
       "doc_id": 147,
@@ -9819,6 +10015,22 @@
           11.074801
         ],
         [
+          "smitten",
+          9.086487
+        ],
+        [
+          "expertise",
+          9.086487
+        ],
+        [
+          "whimsy",
+          9.086487
+        ],
+        [
+          "vestibule",
+          9.086487
+        ],
+        [
           "believable",
           8.863344
         ],
@@ -9833,22 +10045,10 @@
         [
           "whistle",
           8.526871
-        ],
-        [
-          "skilled",
-          8.526871
-        ],
-        [
-          "occasion",
-          8.524492
-        ],
-        [
-          "fabulous",
-          8.329983
         ]
       ],
-      "keyword_count": 12,
-      "total_unique_terms": 118
+      "keyword_count": 13,
+      "total_unique_terms": 122
     },
     "149": {
       "doc_id": 149,
@@ -9860,6 +10060,18 @@
         [
           "anniversary",
           10.799633
+        ],
+        [
+          "gt",
+          9.374169
+        ],
+        [
+          "hara",
+          9.374169
+        ],
+        [
+          "tension",
+          9.086487
         ],
         [
           "husband",
@@ -9888,22 +10100,18 @@
         [
           "stop",
           7.466969
-        ],
-        [
-          "expect",
-          7.441466
-        ],
-        [
-          "birthday",
-          7.391872
         ]
       ],
-      "keyword_count": 11,
-      "total_unique_terms": 108
+      "keyword_count": 12,
+      "total_unique_terms": 111
     },
     "150": {
       "doc_id": 150,
       "(keyword, score)": [
+        [
+          "fra",
+          19.069014
+        ],
         [
           "urchin",
           14.085007
@@ -9911,6 +10119,10 @@
         [
           "foie",
           9.788818
+        ],
+        [
+          "harmonious",
+          9.374169
         ],
         [
           "create",
@@ -9927,18 +10139,10 @@
         [
           "harpoon",
           8.681022
-        ],
-        [
-          "sea",
-          8.599755
-        ],
-        [
-          "unconventional",
-          8.526871
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 76
+      "total_unique_terms": 78
     },
     "151": {
       "doc_id": 151,
@@ -9980,8 +10184,36 @@
           9.441598
         ],
         [
+          "disruptive",
+          9.374169
+        ],
+        [
+          "brash",
+          9.374169
+        ],
+        [
+          "offender",
+          9.374169
+        ],
+        [
           "tonight",
           9.341016
+        ],
+        [
+          "pellegrino",
+          9.086487
+        ],
+        [
+          "splatter",
+          9.086487
+        ],
+        [
+          "conversational",
+          9.086487
+        ],
+        [
+          "acted",
+          9.086487
         ],
         [
           "poop",
@@ -10002,38 +10234,10 @@
         [
           "reminder",
           8.39334
-        ],
-        [
-          "george",
-          8.275557
-        ],
-        [
-          "granny",
-          8.275557
-        ],
-        [
-          "ambient",
-          8.275557
-        ],
-        [
-          "gentle",
-          8.275557
-        ],
-        [
-          "sentiment",
-          8.275557
-        ],
-        [
-          "call",
-          8.196624
-        ],
-        [
-          "diner",
-          8.179773
         ]
       ],
       "keyword_count": 22,
-      "total_unique_terms": 212
+      "total_unique_terms": 219
     },
     "152": {
       "doc_id": 152,
@@ -10166,20 +10370,20 @@
           9.115808
         ],
         [
+          "balloon",
+          9.086487
+        ],
+        [
           "cleanser",
           8.863344
         ],
         [
           "bf",
           8.752685
-        ],
-        [
-          "interactive",
-          8.681022
         ]
       ],
       "keyword_count": 19,
-      "total_unique_terms": 188
+      "total_unique_terms": 189
     },
     "154": {
       "doc_id": 154,
@@ -10187,6 +10391,10 @@
         [
           "john",
           15.691786
+        ],
+        [
+          "preparers",
+          15.38476
         ],
         [
           "wife",
@@ -10233,6 +10441,10 @@
           9.138944
         ],
         [
+          "evidently",
+          9.086487
+        ],
+        [
           "illustrate",
           8.863344
         ],
@@ -10267,18 +10479,10 @@
         [
           "dentist",
           8.275557
-        ],
-        [
-          "buy",
-          8.22194
-        ],
-        [
-          "uptight",
-          8.170196
         ]
       ],
       "keyword_count": 23,
-      "total_unique_terms": 228
+      "total_unique_terms": 230
     },
     "155": {
       "doc_id": 155,
@@ -10304,20 +10508,20 @@
           10.717725
         ],
         [
+          "biting",
+          9.086487
+        ],
+        [
           "plateau",
           8.681022
         ],
         [
           "famous",
           8.369823
-        ],
-        [
-          "raw",
-          8.114592
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 71
+      "total_unique_terms": 72
     },
     "156": {
       "doc_id": 156,
@@ -10325,6 +10529,10 @@
         [
           "alinea",
           27.330731
+        ],
+        [
+          "pave",
+          15.871848
         ],
         [
           "brat",
@@ -10367,6 +10575,18 @@
           9.836072
         ],
         [
+          "died",
+          9.374169
+        ],
+        [
+          "engaged",
+          9.374169
+        ],
+        [
+          "milestone",
+          9.374169
+        ],
+        [
           "course",
           9.341016
         ],
@@ -10383,40 +10603,28 @@
           9.093071
         ],
         [
+          "arrest",
+          9.086487
+        ],
+        [
+          "tribute",
+          9.086487
+        ],
+        [
+          "emperor",
+          9.086487
+        ],
+        [
           "camouflage",
           8.863344
         ],
         [
           "sound",
           8.702173
-        ],
-        [
-          "development",
-          8.681022
-        ],
-        [
-          "publication",
-          8.681022
-        ],
-        [
-          "exceeded",
-          8.681022
-        ],
-        [
-          "waver",
-          8.681022
-        ],
-        [
-          "tube",
-          8.526871
-        ],
-        [
-          "universal",
-          8.526871
         ]
       ],
-      "keyword_count": 23,
-      "total_unique_terms": 229
+      "keyword_count": 24,
+      "total_unique_terms": 236
     },
     "157": {
       "doc_id": 157,
@@ -10442,20 +10650,20 @@
           9.365033
         ],
         [
+          "quad",
+          9.086487
+        ],
+        [
           "art",
           8.839089
         ],
         [
           "goood",
           8.170196
-        ],
-        [
-          "mesh",
-          7.987875
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 72
+      "total_unique_terms": 73
     },
     "158": {
       "doc_id": 158,
@@ -10501,12 +10709,36 @@
           9.426608
         ],
         [
+          "wooded",
+          9.374169
+        ],
+        [
+          "medieval",
+          9.374169
+        ],
+        [
+          "van",
+          9.374169
+        ],
+        [
+          "rookie",
+          9.374169
+        ],
+        [
           "car",
           9.282424
         ],
         [
           "strange",
           9.270945
+        ],
+        [
+          "oddity",
+          9.086487
+        ],
+        [
+          "association",
+          9.086487
         ],
         [
           "dungeon",
@@ -10523,30 +10755,10 @@
         [
           "plainly",
           8.681022
-        ],
-        [
-          "immense",
-          8.681022
-        ],
-        [
-          "alice",
-          8.526871
-        ],
-        [
-          "plunk",
-          8.526871
-        ],
-        [
-          "erase",
-          8.526871
-        ],
-        [
-          "inexcusable",
-          8.526871
         ]
       ],
-      "keyword_count": 21,
-      "total_unique_terms": 207
+      "keyword_count": 22,
+      "total_unique_terms": 213
     },
     "159": {
       "doc_id": 159,
@@ -10574,6 +10786,10 @@
         [
           "coleslaw",
           9.107492
+        ],
+        [
+          "charmingly",
+          9.086487
         ],
         [
           "bf",
@@ -10614,14 +10830,10 @@
         [
           "unhappy",
           7.381739
-        ],
-        [
-          "factory",
-          7.381739
         ]
       ],
       "keyword_count": 17,
-      "total_unique_terms": 162
+      "total_unique_terms": 163
     },
     "160": {
       "doc_id": 160,
@@ -10637,6 +10849,10 @@
         [
           "constantly",
           11.779446
+        ],
+        [
+          "dwight",
+          9.374169
         ],
         [
           "broth",
@@ -10669,14 +10885,10 @@
         [
           "reminded",
           8.074886
-        ],
-        [
-          "kalbi",
-          7.987875
         ]
       ],
       "keyword_count": 12,
-      "total_unique_terms": 112
+      "total_unique_terms": 113
     },
     "161": {
       "doc_id": 161,
@@ -10730,8 +10942,20 @@
           9.57553
         ],
         [
+          "cancelled",
+          9.374169
+        ],
+        [
+          "debevics",
+          9.374169
+        ],
+        [
           "item",
           9.371458
+        ],
+        [
+          "dart",
+          9.086487
         ],
         [
           "dive",
@@ -10740,22 +10964,10 @@
         [
           "disappears",
           8.863344
-        ],
-        [
-          "corridor",
-          8.681022
-        ],
-        [
-          "except",
-          8.681022
-        ],
-        [
-          "weiner",
-          8.681022
         ]
       ],
       "keyword_count": 18,
-      "total_unique_terms": 171
+      "total_unique_terms": 174
     },
     "162": {
       "doc_id": 162,
@@ -10767,6 +10979,10 @@
         [
           "sheet",
           15.491408
+        ],
+        [
+          "earl",
+          15.38476
         ],
         [
           "tube",
@@ -10857,6 +11073,14 @@
           9.570514
         ],
         [
+          "chao",
+          9.374169
+        ],
+        [
+          "pave",
+          9.374169
+        ],
+        [
           "broth",
           9.282424
         ],
@@ -10865,28 +11089,20 @@
           9.247899
         ],
         [
-          "sugar",
-          8.996921
+          "jello",
+          9.086487
         ],
         [
-          "seamlessly",
-          8.863344
+          "progressively",
+          9.086487
         ],
         [
-          "extract",
-          8.863344
-        ],
-        [
-          "froth",
-          8.863344
-        ],
-        [
-          "droplet",
-          8.863344
+          "sourness",
+          9.086487
         ]
       ],
-      "keyword_count": 31,
-      "total_unique_terms": 306
+      "keyword_count": 32,
+      "total_unique_terms": 314
     },
     "163": {
       "doc_id": 163,
@@ -10940,8 +11156,16 @@
           9.516759
         ],
         [
+          "goof",
+          9.374169
+        ],
+        [
           "gelato",
           9.248218
+        ],
+        [
+          "nudge",
+          9.086487
         ],
         [
           "honey",
@@ -10978,18 +11202,10 @@
         [
           "manzo",
           8.074886
-        ],
-        [
-          "meatball",
-          8.068983
-        ],
-        [
-          "wink",
-          7.907832
         ]
       ],
       "keyword_count": 24,
-      "total_unique_terms": 233
+      "total_unique_terms": 235
     },
     "164": {
       "doc_id": 164,
@@ -11005,6 +11221,10 @@
         [
           "course",
           16.252452
+        ],
+        [
+          "caveman",
+          15.871848
         ],
         [
           "pillow",
@@ -11063,36 +11283,36 @@
           9.426608
         ],
         [
+          "taper",
+          9.374169
+        ],
+        [
+          "painstakingly",
+          9.374169
+        ],
+        [
+          "chemistry",
+          9.374169
+        ],
+        [
+          "paring",
+          9.374169
+        ],
+        [
+          "fetish",
+          9.374169
+        ],
+        [
+          "dinnerware",
+          9.374169
+        ],
+        [
           "match",
           9.203658
-        ],
-        [
-          "voila",
-          8.863344
-        ],
-        [
-          "immaculately",
-          8.863344
-        ],
-        [
-          "sparsely",
-          8.863344
-        ],
-        [
-          "spew",
-          8.863344
-        ],
-        [
-          "dissapoint",
-          8.863344
-        ],
-        [
-          "piano",
-          8.863344
         ]
       ],
-      "keyword_count": 24,
-      "total_unique_terms": 237
+      "keyword_count": 25,
+      "total_unique_terms": 248
     },
     "165": {
       "doc_id": 165,
@@ -11161,6 +11381,10 @@
       "doc_id": 166,
       "(keyword, score)": [
         [
+          "chanterelle",
+          15.38476
+        ],
+        [
           "oyster",
           13.161931
         ],
@@ -11225,6 +11449,14 @@
           9.570514
         ],
         [
+          "province",
+          9.374169
+        ],
+        [
+          "moving",
+          9.374169
+        ],
+        [
           "combination",
           9.124972
         ],
@@ -11251,26 +11483,18 @@
         [
           "jeff",
           8.681022
-        ],
-        [
-          "personally",
-          8.452432
-        ],
-        [
-          "caramelize",
-          8.396914
-        ],
-        [
-          "opposed",
-          8.39334
         ]
       ],
       "keyword_count": 26,
-      "total_unique_terms": 256
+      "total_unique_terms": 259
     },
     "167": {
       "doc_id": 167,
       "(keyword, score)": [
+        [
+          "scott",
+          19.069014
+        ],
         [
           "country",
           11.353884
@@ -11290,6 +11514,14 @@
         [
           "absolute",
           9.464658
+        ],
+        [
+          "va",
+          9.374169
+        ],
+        [
+          "sought",
+          9.374169
         ],
         [
           "hip",
@@ -11318,22 +11550,10 @@
         [
           "stoke",
           8.170196
-        ],
-        [
-          "rinds",
-          8.170196
-        ],
-        [
-          "phase",
-          8.170196
-        ],
-        [
-          "imaginative",
-          8.074886
         ]
       ],
       "keyword_count": 15,
-      "total_unique_terms": 144
+      "total_unique_terms": 147
     },
     "168": {
       "doc_id": 168,
@@ -11373,6 +11593,18 @@
         [
           "glass",
           9.152688
+        ],
+        [
+          "sensual",
+          9.086487
+        ],
+        [
+          "encrust",
+          9.086487
+        ],
+        [
+          "zealand",
+          9.086487
         ],
         [
           "sexual",
@@ -11417,22 +11649,10 @@
         [
           "contender",
           8.170196
-        ],
-        [
-          "dining",
-          8.149624
-        ],
-        [
-          "ponder",
-          8.074886
-        ],
-        [
-          "blazer",
-          7.987875
         ]
       ],
       "keyword_count": 23,
-      "total_unique_terms": 224
+      "total_unique_terms": 227
     },
     "169": {
       "doc_id": 169,
@@ -11454,8 +11674,20 @@
           10.490935
         ],
         [
+          "fixin",
+          9.374169
+        ],
+        [
+          "enought",
+          9.374169
+        ],
+        [
           "entree",
           9.090944
+        ],
+        [
+          "int",
+          9.086487
         ],
         [
           "restuarants",
@@ -11472,22 +11704,10 @@
         [
           "trough",
           8.681022
-        ],
-        [
-          "appetizer",
-          8.540846
-        ],
-        [
-          "bathroom",
-          8.265597
-        ],
-        [
-          "communal",
-          8.114592
         ]
       ],
       "keyword_count": 12,
-      "total_unique_terms": 116
+      "total_unique_terms": 119
     },
     "170": {
       "doc_id": 170,
@@ -11495,6 +11715,10 @@
         [
           "pic",
           15.907322
+        ],
+        [
+          "ga",
+          15.871848
         ],
         [
           "vessel",
@@ -11545,6 +11769,42 @@
           9.590969
         ],
         [
+          "chopsticks",
+          9.374169
+        ],
+        [
+          "sequentially",
+          9.374169
+        ],
+        [
+          "blogger",
+          9.374169
+        ],
+        [
+          "deconstructed",
+          9.374169
+        ],
+        [
+          "pièce",
+          9.374169
+        ],
+        [
+          "publish",
+          9.086487
+        ],
+        [
+          "papaya",
+          9.086487
+        ],
+        [
+          "deflate",
+          9.086487
+        ],
+        [
+          "earl",
+          9.086487
+        ],
+        [
           "hint",
           8.89313
         ],
@@ -11555,46 +11815,10 @@
         [
           "tailor",
           8.863344
-        ],
-        [
-          "fatigue",
-          8.863344
-        ],
-        [
-          "versa",
-          8.863344
-        ],
-        [
-          "meticulously",
-          8.863344
-        ],
-        [
-          "fixate",
-          8.863344
-        ],
-        [
-          "prepares",
-          8.863344
-        ],
-        [
-          "roll",
-          8.853946
-        ],
-        [
-          "stainless",
-          8.681022
-        ],
-        [
-          "sous",
-          8.681022
-        ],
-        [
-          "teeter",
-          8.681022
         ]
       ],
-      "keyword_count": 25,
-      "total_unique_terms": 241
+      "keyword_count": 26,
+      "total_unique_terms": 251
     },
     "171": {
       "doc_id": 171,
@@ -11656,12 +11880,28 @@
           9.543423
         ],
         [
+          "unmarked",
+          9.374169
+        ],
+        [
+          "magnifies",
+          9.374169
+        ],
+        [
           "birthday",
           9.162035
         ],
         [
           "world",
           9.093071
+        ],
+        [
+          "edition",
+          9.086487
+        ],
+        [
+          "pamper",
+          9.086487
         ],
         [
           "cuisine",
@@ -11672,36 +11912,24 @@
           8.863344
         ],
         [
+          "dud",
+          8.863344
+        ],
+        [
           "transcend",
           8.863344
-        ],
-        [
-          "utilize",
-          8.863344
-        ],
-        [
-          "present",
-          8.752685
-        ],
-        [
-          "nondescript",
-          8.681022
-        ],
-        [
-          "evoke",
-          8.526871
-        ],
-        [
-          "lasting",
-          8.39334
         ]
       ],
       "keyword_count": 24,
-      "total_unique_terms": 233
+      "total_unique_terms": 238
     },
     "172": {
       "doc_id": 172,
       "(keyword, score)": [
+        [
+          "dashi",
+          15.871848
+        ],
         [
           "yuzu",
           15.799072
@@ -11783,6 +12011,42 @@
           9.414113
         ],
         [
+          "swept",
+          9.374169
+        ],
+        [
+          "poem",
+          9.374169
+        ],
+        [
+          "passionfruit",
+          9.374169
+        ],
+        [
+          "sabayon",
+          9.374169
+        ],
+        [
+          "dehydrate",
+          9.374169
+        ],
+        [
+          "agedashi",
+          9.374169
+        ],
+        [
+          "hungarian",
+          9.374169
+        ],
+        [
+          "centerpiece",
+          9.374169
+        ],
+        [
+          "interlude",
+          9.374169
+        ],
+        [
           "broth",
           9.282424
         ],
@@ -11791,48 +12055,12 @@
           9.225791
         ],
         [
-          "curry",
-          8.948953
-        ],
-        [
-          "populate",
-          8.863344
-        ],
-        [
-          "sparsely",
-          8.863344
-        ],
-        [
-          "ting",
-          8.863344
-        ],
-        [
-          "mignonette",
-          8.863344
-        ],
-        [
-          "tropical",
-          8.863344
-        ],
-        [
-          "shiso",
-          8.863344
-        ],
-        [
-          "imitate",
-          8.863344
-        ],
-        [
-          "pluck",
-          8.863344
-        ],
-        [
-          "aversion",
-          8.681022
+          "captivate",
+          9.086487
         ]
       ],
-      "keyword_count": 32,
-      "total_unique_terms": 313
+      "keyword_count": 33,
+      "total_unique_terms": 325
     },
     "173": {
       "doc_id": 173,
@@ -11846,20 +12074,20 @@
           10.166033
         ],
         [
+          "boycott",
+          9.086487
+        ],
+        [
           "massively",
           8.526871
         ],
         [
           "swears",
           8.39334
-        ],
-        [
-          "miniscule",
-          8.170196
         ]
       ],
       "keyword_count": 5,
-      "total_unique_terms": 45
+      "total_unique_terms": 46
     },
     "174": {
       "doc_id": 174,
@@ -11877,6 +12105,14 @@
           9.598046
         ],
         [
+          "tomatoe",
+          9.086487
+        ],
+        [
+          "flavourless",
+          9.086487
+        ],
+        [
           "5food",
           8.681022
         ],
@@ -11887,22 +12123,18 @@
         [
           "pizano",
           8.526871
-        ],
-        [
-          "pizza",
-          8.464149
-        ],
-        [
-          "washroom",
-          8.39334
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 72
+      "total_unique_terms": 74
     },
     "175": {
       "doc_id": 175,
       "(keyword, score)": [
+        [
+          "cumbersome",
+          9.374169
+        ],
         [
           "antique",
           7.639568
@@ -11918,14 +12150,10 @@
         [
           "purchase",
           6.329647
-        ],
-        [
-          "dislike",
-          6.313898
         ]
       ],
       "keyword_count": 5,
-      "total_unique_terms": 45
+      "total_unique_terms": 46
     },
     "176": {
       "doc_id": 176,
@@ -11979,28 +12207,32 @@
           9.093993
         ],
         [
+          "economics",
+          9.086487
+        ],
+        [
+          "prague",
+          9.086487
+        ],
+        [
+          "subtitle",
+          9.086487
+        ],
+        [
+          "uneducated",
+          9.086487
+        ],
+        [
+          "emperor",
+          9.086487
+        ],
+        [
           "travel",
           8.958438
-        ],
-        [
-          "professor",
-          8.863344
-        ],
-        [
-          "spends",
-          8.863344
-        ],
-        [
-          "mit",
-          8.863344
-        ],
-        [
-          "perfected",
-          8.863344
         ]
       ],
-      "keyword_count": 17,
-      "total_unique_terms": 167
+      "keyword_count": 18,
+      "total_unique_terms": 172
     },
     "177": {
       "doc_id": 177,
@@ -12058,6 +12290,10 @@
           10.03123
         ],
         [
+          "phenomenally",
+          9.374169
+        ],
+        [
           "chip",
           9.312173
         ],
@@ -12080,14 +12316,10 @@
         [
           "bite",
           8.73719
-        ],
-        [
-          "skin",
-          8.702883
         ]
       ],
       "keyword_count": 20,
-      "total_unique_terms": 196
+      "total_unique_terms": 197
     },
     "178": {
       "doc_id": 178,
@@ -12109,20 +12341,20 @@
           9.585243
         ],
         [
+          "micheladas",
+          9.086487
+        ],
+        [
           "tacos",
           8.847977
         ],
         [
           "penis",
           8.681022
-        ],
-        [
-          "doorman",
-          8.39334
         ]
       ],
       "keyword_count": 7,
-      "total_unique_terms": 65
+      "total_unique_terms": 66
     },
     "179": {
       "doc_id": 179,
@@ -12156,6 +12388,18 @@
           9.698092
         ],
         [
+          "created",
+          9.374169
+        ],
+        [
+          "az",
+          9.374169
+        ],
+        [
+          "waltz",
+          9.086487
+        ],
+        [
           "superstar",
           8.863344
         ],
@@ -12182,22 +12426,10 @@
         [
           "downtown",
           8.27828
-        ],
-        [
-          "brian",
-          8.170196
-        ],
-        [
-          "gnocci",
-          8.170196
-        ],
-        [
-          "garganelli",
-          8.074886
         ]
       ],
       "keyword_count": 17,
-      "total_unique_terms": 161
+      "total_unique_terms": 164
     },
     "180": {
       "doc_id": 180,
@@ -12213,6 +12445,26 @@
         [
           "apps",
           9.503583
+        ],
+        [
+          "snout",
+          9.374169
+        ],
+        [
+          "distraught",
+          9.374169
+        ],
+        [
+          "jazzed",
+          9.086487
+        ],
+        [
+          "messed",
+          9.086487
+        ],
+        [
+          "trial",
+          9.086487
         ],
         [
           "sell",
@@ -12237,30 +12489,10 @@
         [
           "yeah",
           7.992008
-        ],
-        [
-          "b",
-          7.833724
-        ],
-        [
-          "knowing",
-          7.833724
-        ],
-        [
-          "host",
-          7.818462
-        ],
-        [
-          "blowing",
-          7.700193
-        ],
-        [
-          "manager",
-          7.554
         ]
       ],
       "keyword_count": 14,
-      "total_unique_terms": 132
+      "total_unique_terms": 137
     },
     "181": {
       "doc_id": 181,
@@ -12298,6 +12530,10 @@
           9.086843
         ],
         [
+          "chowed",
+          9.086487
+        ],
+        [
           "bean",
           8.931798
         ],
@@ -12312,14 +12548,10 @@
         [
           "restrain",
           8.074886
-        ],
-        [
-          "kc",
-          7.907832
         ]
       ],
       "keyword_count": 13,
-      "total_unique_terms": 121
+      "total_unique_terms": 122
     },
     "182": {
       "doc_id": 182,
@@ -12353,12 +12585,40 @@
           9.436265
         ],
         [
+          "dehydrate",
+          9.374169
+        ],
+        [
+          "centerpiece",
+          9.374169
+        ],
+        [
+          "snip",
+          9.374169
+        ],
+        [
+          "rehearse",
+          9.374169
+        ],
+        [
           "course",
           9.341016
         ],
         [
           "lime",
           9.270945
+        ],
+        [
+          "gastronomy",
+          9.086487
+        ],
+        [
+          "bazaar",
+          9.086487
+        ],
+        [
+          "classical",
+          9.086487
         ],
         [
           "basil",
@@ -12391,34 +12651,10 @@
         [
           "presentation",
           8.584433
-        ],
-        [
-          "provide",
-          8.539279
-        ],
-        [
-          "addition",
-          8.495299
-        ],
-        [
-          "experience",
-          8.442992
-        ],
-        [
-          "refrigerator",
-          8.275557
-        ],
-        [
-          "impact",
-          8.275557
-        ],
-        [
-          "pasta",
-          8.260327
         ]
       ],
-      "keyword_count": 23,
-      "total_unique_terms": 226
+      "keyword_count": 24,
+      "total_unique_terms": 233
     },
     "183": {
       "doc_id": 183,
@@ -12430,6 +12666,14 @@
         [
           "bloody",
           9.426608
+        ],
+        [
+          "chargrilled",
+          9.374169
+        ],
+        [
+          "contaminate",
+          9.086487
         ],
         [
           "softshell",
@@ -12446,14 +12690,10 @@
         [
           "raw",
           8.114592
-        ],
-        [
-          "emeril",
-          7.833724
         ]
       ],
-      "keyword_count": 7,
-      "total_unique_terms": 69
+      "keyword_count": 8,
+      "total_unique_terms": 71
     },
     "184": {
       "doc_id": 184,
@@ -12461,6 +12701,14 @@
         [
           "taco",
           11.918398
+        ],
+        [
+          "pescetarian",
+          9.374169
+        ],
+        [
+          "saving",
+          9.374169
         ],
         [
           "carnival",
@@ -12481,22 +12729,18 @@
         [
           "citrusy",
           7.700193
-        ],
-        [
-          "covered",
-          7.58241
-        ],
-        [
-          "indoor",
-          7.038794
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 75
+      "total_unique_terms": 77
     },
     "185": {
       "doc_id": 185,
       "(keyword, score)": [
+        [
+          "columbia",
+          9.374169
+        ],
         [
           "wednesday",
           9.086843
@@ -12524,14 +12768,10 @@
         [
           "resemble",
           6.80922
-        ],
-        [
-          "sans",
-          6.622634
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 73
+      "total_unique_terms": 74
     },
     "186": {
       "doc_id": 186,
@@ -12651,6 +12891,10 @@
       "doc_id": 188,
       "(keyword, score)": [
         [
+          "organ",
+          15.38476
+        ],
+        [
           "compote",
           15.223136
         ],
@@ -12681,6 +12925,10 @@
         [
           "gras",
           9.37717
+        ],
+        [
+          "heathen",
+          9.374169
         ],
         [
           "spread",
@@ -12717,18 +12965,10 @@
         [
           "wholly",
           8.39334
-        ],
-        [
-          "curly",
-          8.275557
-        ],
-        [
-          "risotto",
-          8.149624
         ]
       ],
       "keyword_count": 19,
-      "total_unique_terms": 184
+      "total_unique_terms": 186
     },
     "189": {
       "doc_id": 189,
@@ -12800,6 +13040,10 @@
     "190": {
       "doc_id": 190,
       "(keyword, score)": [
+        [
+          "snip",
+          15.871848
+        ],
         [
           "garden",
           15.385466
@@ -12873,6 +13117,18 @@
           9.530039
         ],
         [
+          "accuracy",
+          9.374169
+        ],
+        [
+          "centerpiece",
+          9.374169
+        ],
+        [
+          "devise",
+          9.374169
+        ],
+        [
           "smooth",
           9.270945
         ],
@@ -12885,36 +13141,24 @@
           9.170992
         ],
         [
-          "form",
-          9.036298
+          "commentary",
+          9.086487
         ],
         [
-          "basil",
-          8.987218
-        ],
-        [
-          "cutest",
-          8.863344
-        ],
-        [
-          "mignonette",
-          8.863344
-        ],
-        [
-          "tentacle",
-          8.863344
-        ],
-        [
-          "chair",
-          8.856911
+          "scientist",
+          9.086487
         ]
       ],
       "keyword_count": 27,
-      "total_unique_terms": 262
+      "total_unique_terms": 268
     },
     "191": {
       "doc_id": 191,
       "(keyword, score)": [
+        [
+          "togethers",
+          9.374169
+        ],
         [
           "maze",
           8.526871
@@ -12938,14 +13182,10 @@
         [
           "ahh",
           7.764731
-        ],
-        [
-          "30th",
-          7.700193
         ]
       ],
       "keyword_count": 7,
-      "total_unique_terms": 69
+      "total_unique_terms": 70
     },
     "192": {
       "doc_id": 192,
@@ -13043,20 +13283,24 @@
           9.414113
         ],
         [
-          "fish",
-          9.334217
+          "controversial",
+          9.374169
         ],
         [
-          "asparagus",
-          9.225791
+          "fish",
+          9.334217
         ]
       ],
       "keyword_count": 25,
-      "total_unique_terms": 249
+      "total_unique_terms": 250
     },
     "193": {
       "doc_id": 193,
       "(keyword, score)": [
+        [
+          "mortadella",
+          19.069014
+        ],
         [
           "description",
           13.268099
@@ -13094,32 +13338,28 @@
           9.640201
         ],
         [
+          "toity",
+          9.374169
+        ],
+        [
           "rabbit",
           9.277319
         ],
         [
-          "pig",
-          8.769616
+          "100th",
+          9.086487
         ],
         [
-          "skin",
-          8.702883
+          "leeks",
+          9.086487
         ],
         [
-          "10th",
-          8.681022
-        ],
-        [
-          "sparkling",
-          8.681022
-        ],
-        [
-          "relegate",
-          8.681022
+          "hoity",
+          9.086487
         ]
       ],
       "keyword_count": 15,
-      "total_unique_terms": 145
+      "total_unique_terms": 150
     },
     "194": {
       "doc_id": 194,
@@ -13157,36 +13397,40 @@
           9.543423
         ],
         [
+          "menta",
+          9.374169
+        ],
+        [
+          "me",
+          9.374169
+        ],
+        [
+          "zabuton",
+          9.374169
+        ],
+        [
           "rabbit",
           9.277319
         ],
         [
+          "crushed",
+          9.086487
+        ],
+        [
           "expectedly",
           8.863344
-        ],
-        [
-          "pig",
-          8.769616
-        ],
-        [
-          "vegetables",
-          8.681022
-        ],
-        [
-          "chartreuse",
-          8.526871
-        ],
-        [
-          "longman",
-          8.39334
         ]
       ],
       "keyword_count": 14,
-      "total_unique_terms": 131
+      "total_unique_terms": 135
     },
     "195": {
       "doc_id": 195,
       "(keyword, score)": [
+        [
+          "balloon",
+          19.069014
+        ],
         [
           "pine",
           15.704111
@@ -13264,28 +13508,32 @@
           9.490508
         ],
         [
+          "fantastical",
+          9.374169
+        ],
+        [
+          "rutabaga",
+          9.374169
+        ],
+        [
+          "salsify",
+          9.374169
+        ],
+        [
+          "dehydrate",
+          9.374169
+        ],
+        [
           "black",
           9.247899
         ],
         [
           "white",
           9.245155
-        ],
-        [
-          "detail",
-          9.170992
-        ],
-        [
-          "truffle",
-          9.102136
-        ],
-        [
-          "hollow",
-          8.863344
         ]
       ],
-      "keyword_count": 24,
-      "total_unique_terms": 240
+      "keyword_count": 26,
+      "total_unique_terms": 253
     },
     "196": {
       "doc_id": 196,
@@ -13311,20 +13559,20 @@
           10.421818
         ],
         [
-          "focused",
-          8.526871
+          "restauranteurs",
+          9.374169
         ],
         [
-          "painting",
-          7.477049
+          "specializes",
+          9.086487
         ],
         [
-          "paul",
-          7.428259
+          "canard",
+          9.086487
         ]
       ],
       "keyword_count": 8,
-      "total_unique_terms": 73
+      "total_unique_terms": 76
     },
     "197": {
       "doc_id": 197,
@@ -13348,6 +13596,18 @@
         [
           "practically",
           9.836072
+        ],
+        [
+          "precocious",
+          9.374169
+        ],
+        [
+          "slant",
+          9.086487
+        ],
+        [
+          "friendliest",
+          9.086487
         ],
         [
           "utilize",
@@ -13408,22 +13668,10 @@
         [
           "knowing",
           7.833724
-        ],
-        [
-          "motion",
-          7.764731
-        ],
-        [
-          "option",
-          7.728527
-        ],
-        [
-          "want",
-          7.667073
         ]
       ],
       "keyword_count": 23,
-      "total_unique_terms": 225
+      "total_unique_terms": 228
     },
     "198": {
       "doc_id": 198,
